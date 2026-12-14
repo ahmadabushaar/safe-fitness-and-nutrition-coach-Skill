@@ -1,0 +1,2404 @@
+{
+  "athlete": "سامر (مثال)",
+  "block": {
+    "ar": "البلوك الأول — المرحلة التأسيسية",
+    "de": "Block 1 — Aufbauphase",
+    "en": "Block 1 — Foundation phase"
+  },
+  "weeks": {
+    "ar": "الأسابيع ١ إلى ٤",
+    "de": "Woche 1 bis 4",
+    "en": "Weeks 1 to 4"
+  },
+  "gym": "Gym",
+  "notice": {
+    "ar": "هذا البرنامج مسوّدة أُعدّت بناءً على المعلومات التي ذكرتها. مع وجود مشكلة ديسك أسفل الظهر، اعرضها على طبيبك أو على أخصائي العلاج الطبيعي قبل البدء.",
+    "de": "Dieser Plan ist ein Entwurf auf Basis deiner Angaben. Bei Bandscheibenproblemen im unteren Rücken lege ihn deinem Arzt oder Physiotherapeuten vor, bevor du startest.",
+    "en": "This plan is a draft based on what you told me. With a lower-back disc problem, show it to your doctor or physiotherapist before starting."
+  },
+  "frame": [
+    [
+      {
+        "ar": "أيام النادي",
+        "de": "Trainingstage",
+        "en": "Gym days"
+      },
+      {
+        "ar": "أربعة",
+        "de": "Vier",
+        "en": "Four"
+      }
+    ],
+    [
+      {
+        "ar": "أيام المشي",
+        "de": "Gehtage",
+        "en": "Walking days"
+      },
+      {
+        "ar": "يومان إلى ثلاثة، من ثلاثين إلى أربعين دقيقة",
+        "de": "Zwei bis drei, 30–40 Minuten",
+        "en": "Two to three, 30–40 minutes"
+      }
+    ],
+    [
+      {
+        "ar": "مدة الحصة",
+        "de": "Dauer je Einheit",
+        "en": "Session length"
+      },
+      {
+        "ar": "من ستين إلى مئة وعشرين دقيقة",
+        "de": "60 bis 120 Minuten",
+        "en": "60 to 120 minutes"
+      }
+    ],
+    [
+      {
+        "ar": "النوم",
+        "de": "Schlaf",
+        "en": "Sleep"
+      },
+      {
+        "ar": "من ثمان إلى عشر ساعات",
+        "de": "Acht bis zehn Stunden",
+        "en": "Eight to ten hours"
+      }
+    ],
+    [
+      {
+        "ar": "هدف هذه المرحلة",
+        "de": "Ziel dieser Phase",
+        "en": "Goal of this phase"
+      },
+      {
+        "ar": "بناء التحمّل والثبات — لا الأرقام",
+        "de": "Ausdauer und Stabilität — keine Rekorde",
+        "en": "Endurance and stability — not numbers"
+      }
+    ],
+    [
+      {
+        "ar": "الجهد المطلوب",
+        "de": "Anstrengung",
+        "en": "Effort"
+      },
+      {
+        "ar": "الأسبوع ١-٢: ستة من عشرة. الأسبوع ٣-٤: سبعة",
+        "de": "Woche 1–2: 6 von 10. Woche 3–4: 7",
+        "en": "Weeks 1–2: 6 out of 10. Weeks 3–4: 7"
+      }
+    ]
+  ],
+  "week": [
+    [
+      {
+        "ar": "السبت",
+        "de": "Samstag",
+        "en": "Saturday"
+      },
+      {
+        "ar": "الجلسة الأولى — دفع",
+        "de": "Einheit 1 — Drücken",
+        "en": "Session 1 — Push"
+      },
+      "s1"
+    ],
+    [
+      {
+        "ar": "الأحد",
+        "de": "Sonntag",
+        "en": "Sunday"
+      },
+      {
+        "ar": "مشي ٣٠-٤٠ دقيقة",
+        "de": "Gehen 30–40 Minuten",
+        "en": "Walk 30–40 minutes"
+      },
+      null
+    ],
+    [
+      {
+        "ar": "الاثنين",
+        "de": "Montag",
+        "en": "Monday"
+      },
+      {
+        "ar": "الجلسة الثانية — أرجل وبطن",
+        "de": "Einheit 2 — Beine & Rumpf",
+        "en": "Session 2 — Legs & core"
+      },
+      "s2"
+    ],
+    [
+      {
+        "ar": "الثلاثاء",
+        "de": "Dienstag",
+        "en": "Tuesday"
+      },
+      {
+        "ar": "مشي أو راحة",
+        "de": "Gehen oder Ruhe",
+        "en": "Walk or rest"
+      },
+      null
+    ],
+    [
+      {
+        "ar": "الأربعاء",
+        "de": "Mittwoch",
+        "en": "Wednesday"
+      },
+      {
+        "ar": "الجلسة الثالثة — سحب",
+        "de": "Einheit 3 — Ziehen",
+        "en": "Session 3 — Pull"
+      },
+      "s3"
+    ],
+    [
+      {
+        "ar": "الخميس",
+        "de": "Donnerstag",
+        "en": "Thursday"
+      },
+      {
+        "ar": "مشي ٣٠-٤٠ دقيقة",
+        "de": "Gehen 30–40 Minuten",
+        "en": "Walk 30–40 minutes"
+      },
+      null
+    ],
+    [
+      {
+        "ar": "الجمعة",
+        "de": "Freitag",
+        "en": "Friday"
+      },
+      {
+        "ar": "الجلسة الرابعة — أرجل وثبات",
+        "de": "Einheit 4 — Beine & Stabilität",
+        "en": "Session 4 — Legs & stability"
+      },
+      "s4"
+    ]
+  ],
+  "sessions": [
+    {
+      "id": "s1",
+      "num": {
+        "ar": "الجلسة الأولى",
+        "de": "Einheit 1",
+        "en": "Session 1"
+      },
+      "title": {
+        "ar": "دفع — صدر وأكتاف",
+        "de": "Drücken — Brust & Schultern",
+        "en": "Push — chest & shoulders"
+      },
+      "cooldown": {
+        "ar": "من خمس إلى عشر دقائق مشي هادئ مع تنفّس عميق. لا تخرج من النادي مباشرة بعد آخر مجموعة.",
+        "de": "Fünf bis zehn Minuten ruhiges Gehen mit tiefer Atmung. Verlasse das Studio nicht direkt nach dem letzten Satz.",
+        "en": "Five to ten minutes of easy walking with deep breathing. Don't leave the gym right after your last set."
+      },
+      "exercises": [
+        {
+          "img": "Leverage_Chest_Press",
+          "en": "Machine Chest Press",
+          "de": "Brustpresse",
+          "ar": "ضغط الصدر على الجهاز",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "ألصق ظهرك بالمسند تماماً ولا تقوّس أسفل ظهرك أثناء الدفع.",
+            "de": "Rücken vollständig an die Lehne, unteren Rücken nicht ins Hohlkreuz drücken.",
+            "en": "Back flat against the pad; don't arch your lower back as you press."
+          },
+          "yt": "machine chest press proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Machine_Shoulder_Military_Press",
+          "en": "Seated Machine Shoulder Press",
+          "de": "Schulterpresse sitzend",
+          "ar": "ضغط الكتف على الجهاز — جالساً",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة",
+          "cue": {
+            "ar": "جالساً بمسند للظهر وليس واقفاً. الوقوف يضع حِملاً على طول العمود الفقري، والجلوس يزيله.",
+            "de": "Sitzend mit Rückenlehne, nicht stehend. Stehen belastet die gesamte Wirbelsäule.",
+            "en": "Seated with back support, not standing. Standing loads the whole spine; sitting removes it."
+          },
+          "yt": "seated machine shoulder press form",
+          "tier": "a"
+        },
+        {
+          "img": "Wide-Grip_Lat_Pulldown",
+          "en": "Lat Pulldown (to chest)",
+          "de": "Latzug zur Brust",
+          "ar": "سحب المسند العلوي إلى الصدر",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "إلى الصدر من الأمام فقط. لا تسحب خلف الرقبة أبداً، ولا ترمِ جذعك إلى الخلف.",
+            "de": "Nur zur Brust nach vorn. Niemals in den Nacken, Oberkörper nicht nach hinten werfen.",
+            "en": "To the chest, front only. Never behind the neck, and don't throw your torso back."
+          },
+          "yt": "lat pulldown to chest proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Leverage_High_Row",
+          "en": "Chest-Supported Row",
+          "de": "Brustgestützte Rudermaschine",
+          "ar": "التجديف بمسند للصدر",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "صدرك مسنود على الوسادة — هذا ما يُلغي الحِمل عن أسفل ظهرك تماماً. هذا سبب اختياره لك.",
+            "de": "Brust liegt auf dem Polster — das nimmt die Last komplett vom unteren Rücken.",
+            "en": "Chest rests on the pad — that's what takes the load off your lower back entirely."
+          },
+          "yt": "chest supported row machine form",
+          "tier": "a"
+        },
+        {
+          "img": "Face_Pull",
+          "en": "Face Pull",
+          "de": "Face Pull am Kabelzug",
+          "ar": "السحب باتجاه الوجه",
+          "sets": "٣ مجموعات",
+          "reps": "خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "ستة",
+          "cue": {
+            "ar": "الكابل على ارتفاع الوجه. اسحب واشدّ لوحي الكتف للخلف. ممتاز لوضعية الرقبة والكتف.",
+            "de": "Kabel auf Gesichtshöhe. Schulterblätter zusammenziehen. Sehr gut für Nacken- und Schulterhaltung.",
+            "en": "Cable at face height. Pull and squeeze the shoulder blades. Great for neck and shoulder posture."
+          },
+          "yt": "face pull cable exercise form",
+          "tier": "a"
+        },
+        {
+          "img": "Triceps_Pushdown",
+          "en": "Triceps Pushdown",
+          "de": "Trizepsdrücken am Kabel",
+          "ar": "دفع الكابل للأسفل — العضلة الثلاثية",
+          "sets": "مجموعتان",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "المرفق ثابت بجانب جسمك، والحركة من الساعد فقط.",
+            "de": "Ellbogen bleibt am Körper, Bewegung nur aus dem Unterarm.",
+            "en": "Elbow fixed at your side; movement from the forearm only."
+          },
+          "yt": "triceps pushdown proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Leverage_Incline_Chest_Press",
+          "en": "Incline Machine Chest Press",
+          "de": "Schrägbank Brustpresse",
+          "ar": "ضغط الصدر المائل على الجهاز",
+          "sets": "مجموعتان",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "تسعون ثانية",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "يستهدف أعلى الصدر. رقبتك محايدة على المسند ولا تدفع رأسك للخلف.",
+            "de": "Zielt auf die obere Brust. Nacken neutral, Kopf nicht gegen die Lehne drücken.",
+            "en": "Targets the upper chest. Neck neutral on the pad; don't push your head back."
+          },
+          "yt": "incline machine chest press form",
+          "tier": "b"
+        },
+        {
+          "img": "Cable_Crossover",
+          "en": "Cable Fly",
+          "de": "Kabelzug Fliegende",
+          "ar": "التفريد بالكابل",
+          "sets": "مجموعتان",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "وزن خفيف وحركة واسعة. المرفق بانثناء بسيط ثابت طوال الحركة.",
+            "de": "Leichtes Gewicht, weite Bewegung. Ellbogen leicht gebeugt und konstant.",
+            "en": "Light weight, wide range. Keep a slight, constant bend in the elbow."
+          },
+          "yt": "cable fly chest proper form",
+          "tier": "b"
+        },
+        {
+          "svg": "deadbug",
+          "en": "Dead Bug",
+          "de": "Dead Bug",
+          "ar": "تمرين الحشرة الميتة",
+          "sets": "مجموعتان",
+          "reps": "ثمانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "أسفل ظهرك ملتصق بالأرض طوال التمرين. إذا ارتفع، أنزل الذراع والساق أقل. هذا تمرين ثبات لا تمرين بطن.",
+            "de": "Unterer Rücken bleibt am Boden. Hebt er ab, Arm und Bein weniger absenken. Das ist Stabilität, kein Bauchtraining.",
+            "en": "Lower back stays on the floor. If it lifts, lower the arm and leg less. This is stability work, not an ab exercise."
+          },
+          "yt": "dead bug exercise core stability form",
+          "tier": "b"
+        },
+        {
+          "img": "Seated_Bent-Over_Rear_Delt_Raise",
+          "en": "Thoracic Extension on Bench",
+          "de": "Brustwirbelsäulen-Extension an der Bank",
+          "ar": {
+            "ar": "مدّ الفقرات الصدرية على المقعد",
+            "de": "BWS-Extension an der Bank",
+            "en": "Thoracic extension on a bench"
+          },
+          "sets": {
+            "ar": "مجموعتان",
+            "de": "2 Sätze",
+            "en": "2 sets"
+          },
+          "reps": {
+            "ar": "ثمانية",
+            "de": "Acht",
+            "en": "Eight"
+          },
+          "rest": {
+            "ar": "ستون ثانية",
+            "de": "60 Sekunden",
+            "en": "60 seconds"
+          },
+          "rpe": {
+            "ar": "بدون وزن",
+            "de": "Ohne Gewicht",
+            "en": "Bodyweight"
+          },
+          "cue": {
+            "ar": "اقعد على مقعد بمسند منخفض، يديك خلف رأسك، وارجع بالجزء العلوي من ظهرك فوق حافة المسند. الحركة من بين لوحي الكتف — أسفل ظهرك لا يتحرك ورقبتك لا ترتمي للخلف. هذا التمرين يفتح المنطقة التي تقوّيها بقية التمارين.",
+            "de": "Auf einer Bank mit niedriger Lehne sitzen, Hände hinter dem Kopf, den oberen Rücken über die Lehnenkante strecken. Bewegung zwischen den Schulterblättern — unterer Rücken bleibt ruhig, Nacken fällt nicht zurück.",
+            "en": "Sit on a bench with a low back rest, hands behind your head, and extend the upper back over the edge. Movement comes from between the shoulder blades — the lower back stays still and the neck doesn't drop back."
+          },
+          "yt": "thoracic extension over bench mobility",
+          "tier": "b"
+        },
+        {
+          "en": "Wall Angel",
+          "de": "Wall Angel",
+          "ar": {
+            "ar": "ملاك الحائط",
+            "de": "Wall Angel",
+            "en": "Wall angel"
+          },
+          "sets": {
+            "ar": "مجموعتان",
+            "de": "2 Sätze",
+            "en": "2 sets"
+          },
+          "reps": {
+            "ar": "ثمانية",
+            "de": "Acht",
+            "en": "Eight"
+          },
+          "rest": {
+            "ar": "ستون ثانية",
+            "de": "60 Sekunden",
+            "en": "60 seconds"
+          },
+          "rpe": {
+            "ar": "بدون وزن",
+            "de": "Ohne Gewicht",
+            "en": "Bodyweight"
+          },
+          "cue": {
+            "ar": "ظهرك ورأسك ملاصقان للحائط، ذراعاك بشكل حرف W، حرّكهما لأعلى وأسفل مع بقاء الملامسة. أصعب مما يبدو، ويريك أين القيد بالضبط. إن انفصل ظهرك عن الحائط، قصّر المدى.",
+            "de": "Rücken und Kopf an der Wand, Arme im W, nach oben und unten führen ohne den Kontakt zu verlieren. Schwerer als es aussieht und zeigt genau, wo die Einschränkung sitzt.",
+            "en": "Back and head against the wall, arms in a W, slide up and down keeping contact. Harder than it looks, and it shows you exactly where the restriction is."
+          },
+          "yt": "wall angel exercise posture thoracic",
+          "tier": "b",
+          "svg": "wallangel"
+        }
+      ],
+      "warmup_items": [
+        {
+          "img": "Bicycling_Stationary",
+          "en": "Stationary Bike",
+          "de": "Fahrrad-Ergometer",
+          "ar": "دراجة ثابتة",
+          "reps": "٥ دقائق",
+          "cue": {
+            "ar": "Leichte Intensität — Körper aufwärmen, nicht ermüden. Durch die Nase atmen.",
+            "de": "Light intensity — warm the body, don't tire it. Breathe through your nose.",
+            "en": "stationary bike warm up light intensity"
+          },
+          "yt": ""
+        },
+        {
+          "img": "Shoulder_Circles",
+          "en": "Shoulder Circles",
+          "de": "Schulterkreisen",
+          "ar": "دوران الكتفين",
+          "reps": "١٠ لكل اتجاه",
+          "cue": {
+            "ar": "Ohne Gewicht. Weiter, langsamer Bewegungsumfang — bereitet die Schulter vor.",
+            "de": "No weight. Wide, slow range — preps the shoulder before pressing or pulling.",
+            "en": "shoulder circles warm up mobility"
+          },
+          "yt": ""
+        },
+        {
+          "img": "Band_Pull_Apart",
+          "en": "Band Pull-Apart",
+          "de": "Band Pull-Apart",
+          "ar": "شدّ المطاط للجانبين",
+          "reps": "١٥ تكرار",
+          "cue": {
+            "ar": "Leichtes Band auf Brusthöhe. Aktiviert oberen Rücken und hintere Schulter.",
+            "de": "Light band at chest height. Activates upper back and rear delts.",
+            "en": "band pull apart warm up form"
+          },
+          "yt": ""
+        },
+        {
+          "en": "Chin Tuck",
+          "de": "Kinn-Einzug",
+          "ar": "سحب الذقن للداخل",
+          "reps": "١٠ مرات",
+          "cue": {
+            "ar": "Aktiviert die tiefen Halsbeuger. Wichtig vor jedem Oberkörpertraining.",
+            "de": "Activates the deep neck flexors. Important before any upper-body session.",
+            "en": "chin tuck exercise neck deep flexors"
+          },
+          "yt": "",
+          "svg": "chintuck"
+        }
+      ],
+      "warmup_note": {
+        "ar": "عشر دقائق. الإحماء الطويل ليس إضاعة وقت — هو ما يجعل التمرين الأول آمناً.",
+        "de": "Zehn Minuten. Ein langes Aufwärmen ist keine Zeitverschwendung — es macht die erste Übung sicher.",
+        "en": "Ten minutes. A long warm-up isn't wasted time — it's what makes the first exercise safe."
+      }
+    },
+    {
+      "id": "s2",
+      "num": {
+        "ar": "الجلسة الثانية",
+        "de": "Einheit 2",
+        "en": "Session 2"
+      },
+      "title": {
+        "ar": "أرجل وبطن",
+        "de": "Beine & Rumpf",
+        "en": "Legs & core"
+      },
+      "cooldown": {
+        "ar": "من خمس إلى عشر دقائق مشي هادئ مع تنفّس عميق. لا تخرج من النادي مباشرة بعد آخر مجموعة.",
+        "de": "Fünf bis zehn Minuten ruhiges Gehen mit tiefer Atmung. Verlasse das Studio nicht direkt nach dem letzten Satz.",
+        "en": "Five to ten minutes of easy walking with deep breathing. Don't leave the gym right after your last set."
+      },
+      "exercises": [
+        {
+          "img": "Leg_Press",
+          "en": "Leg Press",
+          "de": "Beinpresse",
+          "ar": "دفع الأرجل",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان ونصف",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "أهم قاعدة في برنامجك كله: توقّف عن النزول قبل أن يرتفع حوضك عن الوسادة. لحظة ارتفاعه هي لحظة انثناء أسفل الظهر تحت أعلى حِمل في النادي.",
+            "de": "Wichtigste Regel deines Plans: Stoppe, bevor sich das Becken von der Lehne löst. Genau dann beugt sich der untere Rücken unter höchster Last.",
+            "en": "The single most important rule in your plan: stop lowering before your pelvis lifts off the pad. That moment is lumbar flexion under the heaviest load in the gym."
+          },
+          "yt": "leg press form lower back safe depth",
+          "tier": "a"
+        },
+        {
+          "img": "Goblet_Squat",
+          "en": "Goblet Squat",
+          "de": "Goblet Squat",
+          "ar": "القرفصاء بالدمبل أمام الصدر",
+          "sets": "٣ مجموعات",
+          "reps": "من ثمانية إلى عشرة",
+          "rest": "دقيقتان",
+          "rpe": "ستة",
+          "cue": {
+            "ar": "انزل إلى العمق الذي يبقى فيه حوضك محايداً فقط. لا تلاحق العمق الكامل.",
+            "de": "Nur so tief, wie das Becken neutral bleibt. Jage nicht der vollen Tiefe hinterher.",
+            "en": "Only as deep as your pelvis stays neutral. Don't chase full depth."
+          },
+          "yt": "goblet squat proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Seated_Leg_Curl",
+          "en": "Seated Leg Curl",
+          "de": "Beinbeuger sitzend",
+          "ar": "ثني الساق على الجهاز",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "تسعون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "العودة إلى الوضع الأول ببطء، في ثلاث ثوانٍ.",
+            "de": "Rückführung langsam, über drei Sekunden.",
+            "en": "Return slowly, over three seconds."
+          },
+          "yt": "seated leg curl proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Butt_Lift_Bridge",
+          "en": "Glute Bridge / Hip Thrust",
+          "de": "Hüftheben",
+          "ar": "رفع الحوض",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "تسعون ثانية",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "ابدأ بوزن جسمك فقط، وفي الأسبوع الثالث أضف وزناً. عضلات المؤخرة القوية هي ما يحمي أسفل ظهرك في العمل.",
+            "de": "Starte mit Körpergewicht, ab Woche drei mit Zusatzgewicht. Starke Gesäßmuskeln schützen deinen Rücken bei der Arbeit.",
+            "en": "Start bodyweight; add load in week three. Strong glutes are what protect your lower back at work."
+          },
+          "yt": "glute bridge hip thrust proper form",
+          "tier": "a"
+        },
+        {
+          "svg": "deadbug",
+          "en": "Dead Bug",
+          "de": "Dead Bug",
+          "ar": "تمرين الحشرة الميتة",
+          "sets": "٣ مجموعات",
+          "reps": "ثمانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "أسفل ظهرك ملتصق بالأرض طوال التمرين. إذا ارتفع، أنزل الذراع والساق أقل. هذا تمرين ثبات لا تمرين بطن.",
+            "de": "Unterer Rücken bleibt am Boden. Hebt er ab, Arm und Bein weniger absenken. Das ist Stabilität, kein Bauchtraining.",
+            "en": "Lower back stays on the floor. If it lifts, lower the arm and leg less. This is stability work, not an ab exercise."
+          },
+          "yt": "dead bug exercise core stability form",
+          "tier": "a"
+        },
+        {
+          "img": "Side_Bridge",
+          "en": "Side Plank",
+          "de": "Seitstütz",
+          "ar": "الثبات الجانبي",
+          "sets": "٣ مجموعات",
+          "reps": "عشرون ثانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "من الركبة إذا كان الوضع الكامل صعباً. يُقوّي العضلات الجانبية دون أي انثناء أو لَيّ للعمود الفقري.",
+            "de": "Auf dem Knie, falls die volle Version zu schwer ist. Kräftigt seitlich ohne Beugung oder Rotation.",
+            "en": "From the knee if the full version is hard. Strengthens the sides with no spinal flexion or rotation."
+          },
+          "yt": "side plank side bridge proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Standing_Calf_Raises",
+          "en": "Calf Raise",
+          "de": "Wadenheben",
+          "ar": "رفع السمانة",
+          "sets": "مجموعتان",
+          "reps": "خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "توقّف لحظة في أعلى نقطة.",
+            "de": "Am obersten Punkt kurz halten.",
+            "en": "Pause briefly at the top."
+          },
+          "yt": "standing calf raise form",
+          "tier": "b"
+        },
+        {
+          "img": "Thigh_Abductor",
+          "en": "Hip Abduction Machine",
+          "de": "Abduktorenmaschine",
+          "ar": "تبعيد الفخذ على الجهاز",
+          "sets": "مجموعتان",
+          "reps": "خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "يقوّي العضلة الألوية المتوسطة على جانب الورك. ضعفها يجعل الحوض غير ثابت أثناء المشي والوقوف، والعمود الفقري هو من يدفع الثمن. تمرين مهم لك.",
+            "de": "Kräftigt den mittleren Gesäßmuskel. Schwäche dort macht das Becken instabil — die Wirbelsäule zahlt den Preis.",
+            "en": "Strengthens the glute medius. Weakness there makes the pelvis unstable when walking and standing, and the spine pays for it."
+          },
+          "yt": "hip abduction machine proper form",
+          "tier": "b"
+        },
+        {
+          "svg": "birddog",
+          "en": "Bird Dog",
+          "de": "Vierfüßlerstand diagonal",
+          "ar": "الطائر الصائد",
+          "sets": "مجموعتان",
+          "reps": "ثمانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "ببطء شديد. مدّ الذراع والساق المقابلة لها، والحوض لا يدور أبداً. تخيّل كوب ماء على أسفل ظهرك.",
+            "de": "Sehr langsam. Gegenüberliegender Arm und Bein, Becken rotiert nicht. Stell dir ein Glas Wasser auf dem Rücken vor.",
+            "en": "Very slow. Opposite arm and leg; the pelvis never rotates. Imagine a glass of water on your lower back."
+          },
+          "yt": "bird dog exercise proper form core",
+          "tier": "b"
+        }
+      ],
+      "warmup_items": [
+        {
+          "img": "Bicycling_Stationary",
+          "en": "Stationary Bike",
+          "de": "Fahrrad-Ergometer",
+          "ar": "دراجة ثابتة",
+          "reps": "٥ دقائق",
+          "cue": {
+            "ar": "Leichte Intensität — Körper aufwärmen, nicht ermüden. Durch die Nase atmen.",
+            "de": "Light intensity — warm the body, don't tire it. Breathe through your nose.",
+            "en": "stationary bike warm up light intensity"
+          },
+          "yt": ""
+        },
+        {
+          "img": "Butt_Lift_Bridge",
+          "en": "Glute Bridge",
+          "de": "Beckenheben",
+          "ar": "رفع الحوض",
+          "reps": "١٥ تكرار",
+          "cue": {
+            "ar": "Ohne Gewicht. Weckt die Gesäßmuskulatur vor dem Beintraining.",
+            "de": "Bodyweight. Wakes up the glutes before leg work — they protect your lower back.",
+            "en": "glute bridge warm up activation"
+          },
+          "yt": ""
+        },
+        {
+          "en": "Bird Dog",
+          "de": "Vierfüßlerstand diagonal",
+          "ar": "الطائر الصائد",
+          "reps": "١٠ لكل جهة",
+          "cue": {
+            "ar": "Langsam. Aktiviert die Rumpfstabilität vor der Beinbelastung.",
+            "de": "Slow. Switches on trunk stability before loading the legs.",
+            "en": "bird dog exercise proper form core"
+          },
+          "yt": "",
+          "svg": "birddog"
+        },
+        {
+          "en": "Hip Hinge with Stick",
+          "de": "Hip Hinge mit Stab",
+          "ar": "الانحناء من الورك بعصا",
+          "reps": "١٠ مرات",
+          "cue": {
+            "ar": "Drei Kontaktpunkte am Stab: Kopf, Schulterblätter, Kreuzbein. Schützt dich bei der Arbeit.",
+            "de": "Three contact points on the stick: head, upper back, sacrum. This is what protects you at work.",
+            "en": "hip hinge dowel drill technique"
+          },
+          "yt": "",
+          "svg": "hiphinge"
+        }
+      ],
+      "warmup_note": {
+        "ar": "عشر دقائق. الإحماء الطويل ليس إضاعة وقت — هو ما يجعل التمرين الأول آمناً.",
+        "de": "Zehn Minuten. Ein langes Aufwärmen ist keine Zeitverschwendung — es macht die erste Übung sicher.",
+        "en": "Ten minutes. A long warm-up isn't wasted time — it's what makes the first exercise safe."
+      }
+    },
+    {
+      "id": "s3",
+      "num": {
+        "ar": "الجلسة الثالثة",
+        "de": "Einheit 3",
+        "en": "Session 3"
+      },
+      "title": {
+        "ar": "سحب — ظهر وأكتاف",
+        "de": "Ziehen — Rücken & Schultern",
+        "en": "Pull — back & shoulders"
+      },
+      "cooldown": {
+        "ar": "من خمس إلى عشر دقائق مشي هادئ مع تنفّس عميق. لا تخرج من النادي مباشرة بعد آخر مجموعة.",
+        "de": "Fünf bis zehn Minuten ruhiges Gehen mit tiefer Atmung. Verlasse das Studio nicht direkt nach dem letzten Satz.",
+        "en": "Five to ten minutes of easy walking with deep breathing. Don't leave the gym right after your last set."
+      },
+      "exercises": [
+        {
+          "img": "Seated_Cable_Rows",
+          "en": "Seated Cable Row (neutral grip)",
+          "de": "Rudern sitzend am Kabel",
+          "ar": "التجديف الجالس بالكابل — قبضة محايدة",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "الجذع ثابت. لا ترجّح جسمك للأمام والخلف — هذا ما يُحمّل أسفل الظهر.",
+            "de": "Oberkörper bleibt ruhig. Kein Vor- und Zurückschwingen — das belastet den unteren Rücken.",
+            "en": "Torso stays still. Don't rock back and forth — that's what loads the lower back."
+          },
+          "yt": "seated cable row proper form neutral grip",
+          "tier": "a"
+        },
+        {
+          "img": "Leverage_Incline_Chest_Press",
+          "en": "Incline Machine Chest Press",
+          "de": "Schrägbank Brustpresse",
+          "ar": "ضغط الصدر المائل على الجهاز",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "يستهدف أعلى الصدر. رقبتك محايدة على المسند ولا تدفع رأسك للخلف.",
+            "de": "Zielt auf die obere Brust. Nacken neutral, Kopf nicht gegen die Lehne drücken.",
+            "en": "Targets the upper chest. Neck neutral on the pad; don't push your head back."
+          },
+          "yt": "incline machine chest press form",
+          "tier": "a"
+        },
+        {
+          "img": "Wide-Grip_Lat_Pulldown",
+          "en": "Lat Pulldown (neutral grip)",
+          "de": "Latzug enger Griff",
+          "ar": "سحب المسند العلوي — قبضة محايدة",
+          "sets": "٣ مجموعات",
+          "reps": "من عشرة إلى اثني عشر",
+          "rest": "دقيقتان",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "القبضة المحايدة أرحم على الكتف والمرفق. إلى الأمام دائماً.",
+            "de": "Neutralgriff ist schonender für Schulter und Ellbogen. Immer nach vorn.",
+            "en": "Neutral grip is kinder to shoulder and elbow. Always to the front."
+          },
+          "yt": "neutral grip lat pulldown form",
+          "tier": "a"
+        },
+        {
+          "img": "Side_Lateral_Raise",
+          "en": "Dumbbell Lateral Raise",
+          "de": "Seitheben mit Kurzhanteln",
+          "ar": "الرفع الجانبي بالدمبل",
+          "sets": "٣ مجموعات",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "ابدأ بأربعة إلى ستة كيلوغرامات. لا ترفع فوق مستوى الكتف.",
+            "de": "Starte mit vier bis sechs Kilo. Nicht über Schulterhöhe heben.",
+            "en": "Start with four to six kilos. Don't raise above shoulder height."
+          },
+          "yt": "dumbbell lateral raise proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Dumbbell_Bicep_Curl",
+          "en": "Dumbbell Bicep Curl",
+          "de": "Bizepscurls",
+          "ar": "ثني الذراع بالدمبل",
+          "sets": "مجموعتان",
+          "reps": "اثنا عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "لا ترجّح جسمك لرفع الوزن. إن احتجت للترجيح فالوزن أثقل من اللازم.",
+            "de": "Kein Schwungholen. Wenn du schwingen musst, ist das Gewicht zu schwer.",
+            "en": "No swinging. If you need to swing, the weight is too heavy."
+          },
+          "yt": "dumbbell bicep curl proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Face_Pull",
+          "en": "Face Pull",
+          "de": "Face Pull am Kabelzug",
+          "ar": "السحب باتجاه الوجه",
+          "sets": "٣ مجموعات",
+          "reps": "خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "ستة",
+          "cue": {
+            "ar": "الكابل على ارتفاع الوجه. اسحب واشدّ لوحي الكتف للخلف. ممتاز لوضعية الرقبة والكتف.",
+            "de": "Kabel auf Gesichtshöhe. Schulterblätter zusammenziehen. Sehr gut für Nacken- und Schulterhaltung.",
+            "en": "Cable at face height. Pull and squeeze the shoulder blades. Great for neck and shoulder posture."
+          },
+          "yt": "face pull cable exercise form",
+          "tier": "a"
+        },
+        {
+          "img": "Reverse_Machine_Flyes",
+          "en": "Reverse Fly Machine",
+          "de": "Reverse Butterfly",
+          "ar": "التفريد العكسي على الجهاز",
+          "sets": "مجموعتان",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "يستهدف مؤخرة الكتف والظهر العلوي — وهما ما يشدّ كتفك للخلف ويريح رقبتك.",
+            "de": "Zielt auf hintere Schulter und oberen Rücken — sie ziehen die Schulter zurück und entlasten den Nacken.",
+            "en": "Targets rear delts and upper back — they pull your shoulder back and relieve the neck."
+          },
+          "yt": "reverse fly machine rear delt form",
+          "tier": "b"
+        },
+        {
+          "img": "Triceps_Pushdown",
+          "en": "Triceps Pushdown",
+          "de": "Trizepsdrücken am Kabel",
+          "ar": "دفع الكابل للأسفل — العضلة الثلاثية",
+          "sets": "مجموعتان",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "المرفق ثابت بجانب جسمك، والحركة من الساعد فقط.",
+            "de": "Ellbogen bleibt am Körper, Bewegung nur aus dem Unterarm.",
+            "en": "Elbow fixed at your side; movement from the forearm only."
+          },
+          "yt": "triceps pushdown proper form",
+          "tier": "b"
+        },
+        {
+          "img": "Pallof_Press",
+          "en": "Pallof Press",
+          "de": "Pallof Press",
+          "ar": "دفع بالوف — مقاومة اللَيّ",
+          "sets": "مجموعتان",
+          "reps": "عشرة لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن ثقيل",
+          "cue": {
+            "ar": "الكابل يشدّك جانبياً وأنت تقاوم الدوران. هذا تمرين مقاومة اللَيّ — وهو ما يحتاجه ظهرك، عكس اللَيّ السريع الممنوع.",
+            "de": "Das Kabel zieht seitlich, du widerstehst der Rotation. Anti-Rotation — genau das braucht dein Rücken.",
+            "en": "The cable pulls you sideways and you resist rotating. Anti-rotation — exactly what your back needs."
+          },
+          "yt": "pallof press anti rotation core form",
+          "tier": "b"
+        },
+        {
+          "img": "Seated_Bent-Over_Rear_Delt_Raise",
+          "en": "Thoracic Extension on Bench",
+          "de": "Brustwirbelsäulen-Extension an der Bank",
+          "ar": {
+            "ar": "مدّ الفقرات الصدرية على المقعد",
+            "de": "BWS-Extension an der Bank",
+            "en": "Thoracic extension on a bench"
+          },
+          "sets": {
+            "ar": "مجموعتان",
+            "de": "2 Sätze",
+            "en": "2 sets"
+          },
+          "reps": {
+            "ar": "ثمانية",
+            "de": "Acht",
+            "en": "Eight"
+          },
+          "rest": {
+            "ar": "ستون ثانية",
+            "de": "60 Sekunden",
+            "en": "60 seconds"
+          },
+          "rpe": {
+            "ar": "بدون وزن",
+            "de": "Ohne Gewicht",
+            "en": "Bodyweight"
+          },
+          "cue": {
+            "ar": "اقعد على مقعد بمسند منخفض، يديك خلف رأسك، وارجع بالجزء العلوي من ظهرك فوق حافة المسند. الحركة من بين لوحي الكتف — أسفل ظهرك لا يتحرك ورقبتك لا ترتمي للخلف. هذا التمرين يفتح المنطقة التي تقوّيها بقية التمارين.",
+            "de": "Auf einer Bank mit niedriger Lehne sitzen, Hände hinter dem Kopf, den oberen Rücken über die Lehnenkante strecken. Bewegung zwischen den Schulterblättern — unterer Rücken bleibt ruhig, Nacken fällt nicht zurück.",
+            "en": "Sit on a bench with a low back rest, hands behind your head, and extend the upper back over the edge. Movement comes from between the shoulder blades — the lower back stays still and the neck doesn't drop back."
+          },
+          "yt": "thoracic extension over bench mobility",
+          "tier": "b"
+        },
+        {
+          "en": "Wall Angel",
+          "de": "Wall Angel",
+          "ar": {
+            "ar": "ملاك الحائط",
+            "de": "Wall Angel",
+            "en": "Wall angel"
+          },
+          "sets": {
+            "ar": "مجموعتان",
+            "de": "2 Sätze",
+            "en": "2 sets"
+          },
+          "reps": {
+            "ar": "ثمانية",
+            "de": "Acht",
+            "en": "Eight"
+          },
+          "rest": {
+            "ar": "ستون ثانية",
+            "de": "60 Sekunden",
+            "en": "60 seconds"
+          },
+          "rpe": {
+            "ar": "بدون وزن",
+            "de": "Ohne Gewicht",
+            "en": "Bodyweight"
+          },
+          "cue": {
+            "ar": "ظهرك ورأسك ملاصقان للحائط، ذراعاك بشكل حرف W، حرّكهما لأعلى وأسفل مع بقاء الملامسة. أصعب مما يبدو، ويريك أين القيد بالضبط. إن انفصل ظهرك عن الحائط، قصّر المدى.",
+            "de": "Rücken und Kopf an der Wand, Arme im W, nach oben und unten führen ohne den Kontakt zu verlieren. Schwerer als es aussieht und zeigt genau, wo die Einschränkung sitzt.",
+            "en": "Back and head against the wall, arms in a W, slide up and down keeping contact. Harder than it looks, and it shows you exactly where the restriction is."
+          },
+          "yt": "wall angel exercise posture thoracic",
+          "tier": "b",
+          "svg": "wallangel"
+        }
+      ],
+      "warmup_items": [
+        {
+          "img": "Rowing_Stationary",
+          "en": "Rowing Machine",
+          "de": "Rudergerät",
+          "ar": "جهاز التجديف",
+          "reps": "٥ دقائق",
+          "cue": {
+            "ar": "Leichte Intensität. Aus der Hüfte bewegen, nicht aus dem unteren Rücken.",
+            "de": "Light intensity. Drive from the hip, not the lower back.",
+            "en": "rowing machine warm up technique"
+          },
+          "yt": ""
+        },
+        {
+          "img": "Band_Pull_Apart",
+          "en": "Band Pull-Apart",
+          "de": "Band Pull-Apart",
+          "ar": "شدّ المطاط للجانبين",
+          "reps": "١٥ تكرار",
+          "cue": {
+            "ar": "Leichtes Band auf Brusthöhe. Aktiviert oberen Rücken und hintere Schulter.",
+            "de": "Light band at chest height. Activates upper back and rear delts.",
+            "en": "band pull apart warm up form"
+          },
+          "yt": ""
+        },
+        {
+          "img": "Shoulder_Circles",
+          "en": "Shoulder Circles",
+          "de": "Schulterkreisen",
+          "ar": "دوران الكتفين",
+          "reps": "١٠ لكل اتجاه",
+          "cue": {
+            "ar": "Ohne Gewicht. Weiter, langsamer Bewegungsumfang — bereitet die Schulter vor.",
+            "de": "No weight. Wide, slow range — preps the shoulder before pressing or pulling.",
+            "en": "shoulder circles warm up mobility"
+          },
+          "yt": ""
+        },
+        {
+          "en": "Chin Tuck",
+          "de": "Kinn-Einzug",
+          "ar": "سحب الذقن للداخل",
+          "reps": "١٠ مرات",
+          "cue": {
+            "ar": "Aktiviert die tiefen Halsbeuger. Wichtig vor jedem Oberkörpertraining.",
+            "de": "Activates the deep neck flexors. Important before any upper-body session.",
+            "en": "chin tuck exercise neck deep flexors"
+          },
+          "yt": "",
+          "svg": "chintuck"
+        }
+      ],
+      "warmup_note": {
+        "ar": "عشر دقائق. الإحماء الطويل ليس إضاعة وقت — هو ما يجعل التمرين الأول آمناً.",
+        "de": "Zehn Minuten. Ein langes Aufwärmen ist keine Zeitverschwendung — es macht die erste Übung sicher.",
+        "en": "Ten minutes. A long warm-up isn't wasted time — it's what makes the first exercise safe."
+      }
+    },
+    {
+      "id": "s4",
+      "num": {
+        "ar": "الجلسة الرابعة",
+        "de": "Einheit 4",
+        "en": "Session 4"
+      },
+      "title": {
+        "ar": "أرجل وثبات الجذع",
+        "de": "Beine & Rumpfstabilität",
+        "en": "Legs & trunk stability"
+      },
+      "cooldown": {
+        "ar": "من خمس إلى عشر دقائق مشي هادئ مع تنفّس عميق. لا تخرج من النادي مباشرة بعد آخر مجموعة.",
+        "de": "Fünf bis zehn Minuten ruhiges Gehen mit tiefer Atmung. Verlasse das Studio nicht direkt nach dem letzten Satz.",
+        "en": "Five to ten minutes of easy walking with deep breathing. Don't leave the gym right after your last set."
+      },
+      "exercises": [
+        {
+          "img": "Leg_Press",
+          "en": "Leg Press",
+          "de": "Beinpresse",
+          "ar": "دفع الأرجل",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "دقيقتان ونصف",
+          "rpe": "ستة إلى سبعة",
+          "cue": {
+            "ar": "أهم قاعدة في برنامجك كله: توقّف عن النزول قبل أن يرتفع حوضك عن الوسادة. لحظة ارتفاعه هي لحظة انثناء أسفل الظهر تحت أعلى حِمل في النادي.",
+            "de": "Wichtigste Regel deines Plans: Stoppe, bevor sich das Becken von der Lehne löst. Genau dann beugt sich der untere Rücken unter höchster Last.",
+            "en": "The single most important rule in your plan: stop lowering before your pelvis lifts off the pad. That moment is lumbar flexion under the heaviest load in the gym."
+          },
+          "yt": "leg press form lower back safe depth",
+          "tier": "a"
+        },
+        {
+          "img": "Dumbbell_Rear_Lunge",
+          "en": "Split Squat / Reverse Lunge",
+          "de": "Ausfallschritt rückwärts",
+          "ar": "الطعن الخلفي",
+          "sets": "٣ مجموعات",
+          "reps": "ثمانية لكل رجل",
+          "rest": "دقيقتان",
+          "rpe": "ستة",
+          "cue": {
+            "ar": "امسك حاملاً أو حائطاً للتوازن في البداية. جذعك مستقيم، لا تنحنِ للأمام.",
+            "de": "Halte dich anfangs fest. Oberkörper aufrecht, nicht nach vorn beugen.",
+            "en": "Hold a rack or wall for balance at first. Torso upright, don't lean forward."
+          },
+          "yt": "reverse lunge proper form beginner",
+          "tier": "a"
+        },
+        {
+          "img": "Seated_Leg_Curl",
+          "en": "Seated Leg Curl",
+          "de": "Beinbeuger sitzend",
+          "ar": "ثني الساق على الجهاز",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "تسعون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "العودة إلى الوضع الأول ببطء، في ثلاث ثوانٍ.",
+            "de": "Rückführung langsam, über drei Sekunden.",
+            "en": "Return slowly, over three seconds."
+          },
+          "yt": "seated leg curl proper form",
+          "tier": "a"
+        },
+        {
+          "img": "Barbell_Hip_Thrust",
+          "en": "Hip Thrust",
+          "de": "Hüftstoß",
+          "ar": "دفع الحوض",
+          "sets": "٣ مجموعات",
+          "reps": "اثنا عشر",
+          "rest": "دقيقتان",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "اشدّ عضلات المؤخرة في الأعلى واثبت ثانية. لا تفرط في رفع الحوض حتى لا يتقوّس أسفل الظهر.",
+            "de": "Oben Gesäß anspannen, eine Sekunde halten. Nicht überstrecken, sonst Hohlkreuz.",
+            "en": "Squeeze the glutes at the top and hold a second. Don't over-lift, or the lower back arches."
+          },
+          "yt": "hip thrust proper form",
+          "tier": "a"
+        },
+        {
+          "svg": "birddog",
+          "en": "Bird Dog",
+          "de": "Vierfüßlerstand diagonal",
+          "ar": "الطائر الصائد",
+          "sets": "٣ مجموعات",
+          "reps": "ثمانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "ببطء شديد. مدّ الذراع والساق المقابلة لها، والحوض لا يدور أبداً. تخيّل كوب ماء على أسفل ظهرك.",
+            "de": "Sehr langsam. Gegenüberliegender Arm und Bein, Becken rotiert nicht. Stell dir ein Glas Wasser auf dem Rücken vor.",
+            "en": "Very slow. Opposite arm and leg; the pelvis never rotates. Imagine a glass of water on your lower back."
+          },
+          "yt": "bird dog exercise proper form core",
+          "tier": "a"
+        },
+        {
+          "img": "Pallof_Press",
+          "en": "Pallof Press",
+          "de": "Pallof Press",
+          "ar": "دفع بالوف — مقاومة اللَيّ",
+          "sets": "٣ مجموعات",
+          "reps": "عشرة لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن ثقيل",
+          "cue": {
+            "ar": "الكابل يشدّك جانبياً وأنت تقاوم الدوران. هذا تمرين مقاومة اللَيّ — وهو ما يحتاجه ظهرك، عكس اللَيّ السريع الممنوع.",
+            "de": "Das Kabel zieht seitlich, du widerstehst der Rotation. Anti-Rotation — genau das braucht dein Rücken.",
+            "en": "The cable pulls you sideways and you resist rotating. Anti-rotation — exactly what your back needs."
+          },
+          "yt": "pallof press anti rotation core form",
+          "tier": "a"
+        },
+        {
+          "img": "Leg_Extensions",
+          "en": "Leg Extension",
+          "de": "Beinstrecker",
+          "ar": "مدّ الساق على الجهاز",
+          "sets": "مجموعتان",
+          "reps": "من اثني عشر إلى خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "وزن معتدل ومدى كامل. إن شعرت بألم أمام الركبة، قصّر المدى ولا تُكمل.",
+            "de": "Moderates Gewicht, voller Bewegungsumfang. Bei Schmerz vorn am Knie den Umfang verkürzen.",
+            "en": "Moderate weight, full range. If you feel pain at the front of the knee, shorten the range."
+          },
+          "yt": "leg extension machine proper form",
+          "tier": "b"
+        },
+        {
+          "img": "Standing_Calf_Raises",
+          "en": "Calf Raise",
+          "de": "Wadenheben",
+          "ar": "رفع السمانة",
+          "sets": "مجموعتان",
+          "reps": "خمسة عشر",
+          "rest": "ستون ثانية",
+          "rpe": "سبعة",
+          "cue": {
+            "ar": "توقّف لحظة في أعلى نقطة.",
+            "de": "Am obersten Punkt kurz halten.",
+            "en": "Pause briefly at the top."
+          },
+          "yt": "standing calf raise form",
+          "tier": "b"
+        },
+        {
+          "svg": "deadbug",
+          "en": "Dead Bug",
+          "de": "Dead Bug",
+          "ar": "تمرين الحشرة الميتة",
+          "sets": "مجموعتان",
+          "reps": "ثمانية لكل جهة",
+          "rest": "خمس وأربعون ثانية",
+          "rpe": "بدون وزن",
+          "cue": {
+            "ar": "أسفل ظهرك ملتصق بالأرض طوال التمرين. إذا ارتفع، أنزل الذراع والساق أقل. هذا تمرين ثبات لا تمرين بطن.",
+            "de": "Unterer Rücken bleibt am Boden. Hebt er ab, Arm und Bein weniger absenken. Das ist Stabilität, kein Bauchtraining.",
+            "en": "Lower back stays on the floor. If it lifts, lower the arm and leg less. This is stability work, not an ab exercise."
+          },
+          "yt": "dead bug exercise core stability form",
+          "tier": "b"
+        }
+      ],
+      "warmup_items": [
+        {
+          "img": "Bicycling_Stationary",
+          "en": "Stationary Bike",
+          "de": "Fahrrad-Ergometer",
+          "ar": "دراجة ثابتة",
+          "reps": "٥ دقائق",
+          "cue": {
+            "ar": "Leichte Intensität — Körper aufwärmen, nicht ermüden. Durch die Nase atmen.",
+            "de": "Light intensity — warm the body, don't tire it. Breathe through your nose.",
+            "en": "stationary bike warm up light intensity"
+          },
+          "yt": ""
+        },
+        {
+          "en": "Bird Dog",
+          "de": "Vierfüßlerstand diagonal",
+          "ar": "الطائر الصائد",
+          "reps": "١٠ لكل جهة",
+          "cue": {
+            "ar": "Langsam. Aktiviert die Rumpfstabilität vor der Beinbelastung.",
+            "de": "Slow. Switches on trunk stability before loading the legs.",
+            "en": "bird dog exercise proper form core"
+          },
+          "yt": "",
+          "svg": "birddog"
+        },
+        {
+          "en": "Hip Hinge with Stick",
+          "de": "Hip Hinge mit Stab",
+          "ar": "الانحناء من الورك بعصا",
+          "reps": "١٠ مرات",
+          "cue": {
+            "ar": "Drei Kontaktpunkte am Stab: Kopf, Schulterblätter, Kreuzbein. Schützt dich bei der Arbeit.",
+            "de": "Three contact points on the stick: head, upper back, sacrum. This is what protects you at work.",
+            "en": "hip hinge dowel drill technique"
+          },
+          "yt": "",
+          "svg": "hiphinge"
+        },
+        {
+          "img": "Butt_Lift_Bridge",
+          "en": "Glute Bridge",
+          "de": "Beckenheben",
+          "ar": "رفع الحوض",
+          "reps": "١٥ تكرار",
+          "cue": {
+            "ar": "Ohne Gewicht. Weckt die Gesäßmuskulatur vor dem Beintraining.",
+            "de": "Bodyweight. Wakes up the glutes before leg work — they protect your lower back.",
+            "en": "glute bridge warm up activation"
+          },
+          "yt": ""
+        }
+      ],
+      "warmup_note": {
+        "ar": "عشر دقائق. الإحماء الطويل ليس إضاعة وقت — هو ما يجعل التمرين الأول آمناً.",
+        "de": "Zehn Minuten. Ein langes Aufwärmen ist keine Zeitverschwendung — es macht die erste Übung sicher.",
+        "en": "Ten minutes. A long warm-up isn't wasted time — it's what makes the first exercise safe."
+      }
+    }
+  ],
+  "daily": {
+    "title": {
+      "ar": "كل يوم — دقيقتان خارج النادي",
+      "de": "Täglich — zwei Minuten außerhalb des Studios",
+      "en": "Daily — two minutes outside the gym"
+    },
+    "note": {
+      "ar": "هذان التمرينان أهم من نصف الجدول، لأنهما يعملان على مصدر الألم نفسه: طريقة حركتك في العمل.",
+      "de": "Diese beiden Übungen sind wichtiger als der halbe Plan, weil sie an der Quelle ansetzen: wie du dich bei der Arbeit bewegst.",
+      "en": "These two matter more than half the plan, because they work on the source: how you move at work."
+    },
+    "items": [
+      {
+        "svg": "chintuck",
+        "en": "Chin Tuck",
+        "ar": {
+          "ar": "سحب الذقن للداخل",
+          "de": "Kinn-Einzug",
+          "en": "Chin tuck"
+        },
+        "reps": {
+          "ar": "عشر مرات، ثبات خمس ثوانٍ",
+          "de": "Zehnmal, fünf Sekunden halten",
+          "en": "Ten reps, five-second hold"
+        },
+        "cue": {
+          "ar": "افعلها في السيارة أو أثناء العمل. تُفعّل العضلات العميقة أمام الرقبة، وهي خط الدفاع الأول عن فقرات رقبتك.",
+          "de": "Mach sie im Auto oder bei der Arbeit. Aktiviert die tiefen Halsbeuger — die erste Verteidigungslinie deiner HWS.",
+          "en": "Do it in the car or at work. It activates the deep neck flexors — the first line of defence for your cervical spine."
+        },
+        "yt": "chin tuck exercise neck deep flexors"
+      },
+      {
+        "svg": "hiphinge",
+        "en": "Hip Hinge with Stick",
+        "ar": {
+          "ar": "الانحناء من الورك بعصا",
+          "de": "Hip Hinge mit Stab",
+          "en": "Hip hinge with a stick"
+        },
+        "reps": {
+          "ar": "عشر مرات",
+          "de": "Zehnmal",
+          "en": "Ten reps"
+        },
+        "cue": {
+          "ar": "عصا مكنسة على ظهرك تلامس ثلاث نقاط: الرأس، ما بين الكتفين، والعجز. ادفع مؤخرتك للخلف مع بقاء الثلاث نقاط ملامسة. هذا يُعلّم جسمك أن ينحني من الورك لا من الظهر — وهذا بالضبط ما يحميك في العمل.",
+          "de": "Ein Besenstiel am Rücken mit drei Kontaktpunkten: Kopf, Schulterblätter, Kreuzbein. Gesäß nach hinten schieben, alle drei Punkte bleiben. So lernt der Körper, aus der Hüfte zu beugen statt aus dem Rücken — genau das schützt dich bei der Arbeit.",
+          "en": "A broomstick on your back touching three points: head, upper back, sacrum. Push your hips back while all three stay in contact. This teaches your body to bend from the hip, not the back — exactly what protects you at work."
+        },
+        "yt": "hip hinge dowel drill technique"
+      },
+      {
+        "img": "Cat_Stretch",
+        "en": "Cat-Camel",
+        "de": "Katze-Kamel",
+        "ar": {
+          "ar": "القط والجمل",
+          "de": "Katze-Kamel",
+          "en": "Cat-camel"
+        },
+        "reps": {
+          "ar": "١٠ مرات ببطء، كل صباح",
+          "de": "10 langsam, jeden Morgen",
+          "en": "10 slow, every morning"
+        },
+        "cue": {
+          "ar": "على أربع، قوّس ظهرك لفوق ثم نزّله. يحرّك الفقرات الصدرية — وهي المنطقة التي يظهر فيها الانحناء أعلى الظهر. دقيقة واحدة كل صباح.",
+          "de": "Im Vierfüßlerstand aufwölben und senken. Mobilisiert die Brustwirbelsäule — dort sitzt die Rundung im oberen Rücken. Eine Minute jeden Morgen.",
+          "en": "On all fours, arch up then lower. Mobilises the thoracic spine — where the upper-back rounding sits. One minute every morning."
+        },
+        "yt": "cat camel exercise spine mobility"
+      }
+    ]
+  },
+  "forbidden": [
+    {
+      "en": "Deadlift",
+      "ar": {
+        "ar": "الرفعة الميتة بكل أشكالها",
+        "de": "Kreuzheben in jeder Form",
+        "en": "Deadlift in any form"
+      },
+      "img": "Barbell_Deadlift",
+      "why": {
+        "ar": "أعلى حِمل انثنائي يقع على القرص القطني في النادي كله.",
+        "de": "Die höchste Beugebelastung auf die Lendenbandscheibe im ganzen Studio.",
+        "en": "The highest flexion load on the lumbar disc in the entire gym."
+      },
+      "alt": {
+        "en": "Hip Thrust",
+        "ar": {
+          "ar": "دفع الحوض",
+          "de": "Hüftstoß",
+          "en": "Hip thrust"
+        },
+        "img": "Barbell_Hip_Thrust",
+        "yt": "hip thrust proper form"
+      },
+      "yt": "barbell deadlift exercise demonstration"
+    },
+    {
+      "en": "Back Squat",
+      "ar": {
+        "ar": "القرفصاء بالبار خلف الرقبة",
+        "de": "Kniebeuge mit Langhantel im Nacken",
+        "en": "Back squat with the bar on the neck"
+      },
+      "img": "Barbell_Squat",
+      "why": {
+        "ar": "ضغط على طول العمود الفقري وحِمل على الرقبة في آن واحد — وعندك إصابة في الاثنين.",
+        "de": "Druck auf die gesamte Wirbelsäule und Last auf den Nacken zugleich — beides ist bei dir betroffen.",
+        "en": "Compression along the whole spine plus load on the neck — you have an issue in both."
+      },
+      "alt": {
+        "en": "Goblet Squat",
+        "ar": {
+          "ar": "القرفصاء بالدمبل أمام الصدر",
+          "de": "Goblet Squat",
+          "en": "Goblet squat"
+        },
+        "img": "Goblet_Squat",
+        "yt": "goblet squat proper form"
+      },
+      "yt": "barbell back squat exercise demonstration"
+    },
+    {
+      "en": "Good Morning",
+      "ar": {
+        "ar": "الانحناء بالبار على الظهر",
+        "de": "Good Morning mit Langhantel",
+        "en": "Good morning with the barbell"
+      },
+      "img": "Good_Morning",
+      "why": {
+        "ar": "انثناء تحت حِمل مع ذراع رافعة طويلة — أسوأ تركيبة ميكانيكية للقرص.",
+        "de": "Beugung unter Last mit langem Hebel — die schlechteste Mechanik für die Bandscheibe.",
+        "en": "Flexion under load with a long lever — the worst mechanics for the disc."
+      },
+      "alt": {
+        "en": "Glute Bridge",
+        "ar": {
+          "ar": "رفع الحوض",
+          "de": "Beckenheben",
+          "en": "Glute bridge"
+        },
+        "img": "Butt_Lift_Bridge",
+        "yt": "glute bridge proper form"
+      },
+      "yt": "barbell good morning exercise demonstration"
+    },
+    {
+      "en": "Crunches",
+      "ar": {
+        "ar": "تمارين البطن بالانثناء",
+        "de": "Crunches",
+        "en": "Crunches"
+      },
+      "img": "Crunches",
+      "why": {
+        "ar": "انثناء متكرر ومحمّل لأسفل الظهر. التكرار هو المشكلة لا الحركة الواحدة.",
+        "de": "Wiederholte belastete Beugung. Das Problem ist die Wiederholung, nicht die einzelne Bewegung.",
+        "en": "Repeated loaded flexion. The repetition is the problem, not one movement."
+      },
+      "alt": {
+        "en": "Dead Bug",
+        "ar": {
+          "ar": "تمرين الحشرة الميتة",
+          "de": "Dead Bug",
+          "en": "Dead bug"
+        },
+        "svg": "deadbug",
+        "yt": "dead bug exercise core stability form"
+      },
+      "yt": "crunches abs exercise demonstration"
+    },
+    {
+      "en": "Sit-Up",
+      "ar": {
+        "ar": "الجلوس من الاستلقاء",
+        "de": "Sit-Up",
+        "en": "Sit-up"
+      },
+      "img": "Sit-Up",
+      "why": {
+        "ar": "نفس سبب المنع السابق، وبمدى أوسع وحِمل أعلى على القرص.",
+        "de": "Gleicher Grund, aber größerer Bewegungsumfang und höhere Bandscheibenlast.",
+        "en": "Same reason as above, with a wider range and higher disc load."
+      },
+      "alt": {
+        "en": "Dead Bug",
+        "ar": {
+          "ar": "تمرين الحشرة الميتة",
+          "de": "Dead Bug",
+          "en": "Dead bug"
+        },
+        "svg": "deadbug",
+        "yt": "dead bug exercise core stability form"
+      },
+      "yt": "sit up exercise demonstration"
+    },
+    {
+      "en": "Russian Twist",
+      "ar": {
+        "ar": "اللَيّ بالوزن",
+        "de": "Russian Twist",
+        "en": "Russian twist"
+      },
+      "img": "Russian_Twist",
+      "why": {
+        "ar": "لَيّ سريع تحت حِمل — أخطر تركيبة على القرص على الإطلاق.",
+        "de": "Schnelle Rotation unter Last — die gefährlichste Kombination für die Bandscheibe.",
+        "en": "Fast rotation under load — the single most dangerous combination for the disc."
+      },
+      "alt": {
+        "en": "Pallof Press",
+        "ar": {
+          "ar": "دفع بالوف — مقاومة اللَيّ",
+          "de": "Pallof Press — Anti-Rotation",
+          "en": "Pallof press — anti-rotation"
+        },
+        "img": "Pallof_Press",
+        "yt": "pallof press anti rotation core form"
+      },
+      "yt": "russian twist exercise demonstration"
+    },
+    {
+      "en": "Back Extension",
+      "ar": {
+        "ar": "جهاز مدّ الظهر",
+        "de": "Rückenstrecker",
+        "en": "Back extension machine"
+      },
+      "img": "Hyperextensions_Back_Extensions",
+      "why": {
+        "ar": "ليس في هذه المرحلة — بسط تحت حِمل قبل أن يتأسس الثبات. نراجعه لاحقاً.",
+        "de": "Nicht in dieser Phase — Streckung unter Last, bevor Stabilität aufgebaut ist.",
+        "en": "Not in this phase — extension under load before stability is established."
+      },
+      "alt": {
+        "en": "Bird Dog",
+        "ar": {
+          "ar": "الطائر الصائد",
+          "de": "Vierfüßlerstand diagonal",
+          "en": "Bird dog"
+        },
+        "svg": "birddog",
+        "yt": "bird dog exercise proper form core"
+      },
+      "yt": "back extension hyperextension machine demonstration"
+    },
+    {
+      "en": "Bent-over Barbell Row",
+      "ar": {
+        "ar": "التجديف المنحني بالبار",
+        "de": "Vorgebeugtes Rudern mit Langhantel",
+        "en": "Bent-over barbell row"
+      },
+      "img": "Bent_Over_Barbell_Row",
+      "why": {
+        "ar": "الجذع معلّق بلا سند تحت حِمل، وأسفل الظهر هو من يحمله طوال المجموعة.",
+        "de": "Der Oberkörper hängt ohne Stütze unter Last — der untere Rücken trägt den ganzen Satz.",
+        "en": "The torso hangs unsupported under load, and the lower back carries it all set."
+      },
+      "alt": {
+        "en": "Chest-Supported Row",
+        "ar": {
+          "ar": "التجديف بمسند للصدر",
+          "de": "Brustgestütztes Rudern",
+          "en": "Chest-supported row"
+        },
+        "img": "Leverage_High_Row",
+        "yt": "chest supported row machine form"
+      },
+      "yt": "bent over barbell row demonstration"
+    },
+    {
+      "en": "Behind-the-neck Pulldown",
+      "ar": {
+        "ar": "السحب خلف الرقبة",
+        "de": "Latzug hinter den Nacken",
+        "en": "Behind-the-neck pulldown"
+      },
+      "img": "Wide-Grip_Pulldown_Behind_The_Neck",
+      "why": {
+        "ar": "بسط قسري للرقبة مع وجود بروز في فقراتها. ينطبق على الضغط خلف الرقبة أيضاً.",
+        "de": "Erzwungene Nackenstreckung bei bestehender Vorwölbung. Gilt auch für Nackendrücken.",
+        "en": "Forced neck extension with an existing protrusion. Applies to behind-the-neck pressing too."
+      },
+      "alt": {
+        "en": "Lat Pulldown (to chest)",
+        "ar": {
+          "ar": "السحب إلى الصدر من الأمام",
+          "de": "Latzug zur Brust",
+          "en": "Lat pulldown to the chest"
+        },
+        "img": "Wide-Grip_Lat_Pulldown",
+        "yt": "lat pulldown to chest proper form"
+      },
+      "yt": "behind the neck lat pulldown demonstration"
+    },
+    {
+      "en": "Standing Overhead Press",
+      "ar": {
+        "ar": "ضغط الكتف واقفاً بالبار",
+        "de": "Überkopfdrücken im Stehen",
+        "en": "Standing overhead press"
+      },
+      "img": "Standing_Military_Press",
+      "why": {
+        "ar": "حِمل يمتد من الرقبة إلى الحوض، ويزداد كلما تعبت وقوّست ظهرك.",
+        "de": "Last vom Nacken bis zum Becken — sie steigt, sobald du ermüdest und ins Hohlkreuz gehst.",
+        "en": "Load running from neck to pelvis, rising as you tire and arch."
+      },
+      "alt": {
+        "en": "Seated Machine Shoulder Press",
+        "ar": {
+          "ar": "ضغط الكتف على الجهاز جالساً",
+          "de": "Schulterpresse sitzend",
+          "en": "Seated machine shoulder press"
+        },
+        "img": "Machine_Shoulder_Military_Press",
+        "yt": "seated machine shoulder press form"
+      },
+      "yt": "standing barbell overhead press demonstration"
+    },
+    {
+      "en": "Weighted Neck Exercise",
+      "ar": {
+        "ar": "أي تمرين رقبة بوزن خارجي",
+        "de": "Nackentraining mit Zusatzgewicht",
+        "en": "Any weighted neck exercise"
+      },
+      "img": "Isometric_Neck_Exercise_-_Front_And_Back",
+      "why": {
+        "ar": "تحميل مباشر على المنطقة المصابة. الرقبة تُقوّى بالثبات لا بالوزن.",
+        "de": "Direkte Last auf die betroffene Region. Der Nacken wird über Stabilität gekräftigt, nicht über Gewicht.",
+        "en": "Direct load on the affected area. The neck is strengthened through stability, not weight."
+      },
+      "alt": {
+        "en": "Chin Tuck",
+        "ar": {
+          "ar": "سحب الذقن للداخل",
+          "de": "Kinn-Einzug",
+          "en": "Chin tuck"
+        },
+        "svg": "chintuck",
+        "yt": "chin tuck exercise neck deep flexors"
+      },
+      "yt": "weighted neck training exercise demonstration"
+    },
+    {
+      "en": "Narrow-grip Upright Row",
+      "ar": {
+        "ar": "السحب العمودي بقبضة ضيقة",
+        "de": "Aufrechtes Rudern mit engem Griff",
+        "en": "Narrow-grip upright row"
+      },
+      "img": "Upright_Barbell_Row",
+      "why": {
+        "ar": "انحشار في الكتف مع حِمل على الرقبة.",
+        "de": "Schulterenge kombiniert mit Nackenbelastung.",
+        "en": "Shoulder impingement combined with load on the neck."
+      },
+      "alt": {
+        "en": "Face Pull",
+        "ar": {
+          "ar": "السحب باتجاه الوجه",
+          "de": "Face Pull",
+          "en": "Face pull"
+        },
+        "img": "Face_Pull",
+        "yt": "face pull cable exercise form"
+      },
+      "yt": "upright row barbell exercise demonstration"
+    }
+  ],
+  "stop": [
+    {
+      "ar": "امتدّ الألم إلى الأسفل — من الظهر إلى الفخذ أو الساق، أو من الرقبة إلى الذراع.",
+      "de": "Der Schmerz wandert nach unten — vom Rücken in Oberschenkel oder Bein, oder vom Nacken in den Arm.",
+      "en": "Pain travels down — from the back into the thigh or leg, or from the neck into the arm."
+    },
+    {
+      "ar": "ظهر تنميل أو وخز جديد لم يكن موجوداً.",
+      "de": "Neues Taubheitsgefühl oder Kribbeln tritt auf.",
+      "en": "New numbness or tingling appears."
+    },
+    {
+      "ar": "ضعف مفاجئ في ذراع أو ساق.",
+      "de": "Plötzliche Schwäche in Arm oder Bein.",
+      "en": "Sudden weakness in an arm or leg."
+    },
+    {
+      "ar": "ألم في الصدر، أو ضيق نفس غير معتاد، أو دوخة.",
+      "de": "Brustschmerz, ungewöhnliche Atemnot oder Schwindel.",
+      "en": "Chest pain, unusual shortness of breath, or dizziness."
+    },
+    {
+      "ar": "ألم حاد لاذع — وليس حرقة العضلة المعتادة.",
+      "de": "Scharfer, stechender Schmerz — nicht das übliche Muskelbrennen.",
+      "en": "Sharp, stabbing pain — not the usual muscle burn."
+    }
+  ],
+  "emergency": {
+    "ar": "إن حدث تغيّر في التبوّل أو التبرّز، أو خدر في المنطقة ما بين الفخذين — هذه حالة طوارئ في اليوم نفسه، وليست تعديل تمرين.",
+    "de": "Bei Veränderungen beim Wasserlassen oder Stuhlgang oder Taubheit im Bereich zwischen den Oberschenkeln: Das ist ein Notfall am selben Tag, keine Übungsanpassung.",
+    "en": "If there's a change in urination or bowel control, or numbness between the thighs — that's a same-day emergency, not an exercise adjustment."
+  },
+  "progress": [
+    [
+      {
+        "ar": "متى تزيد الوزن",
+        "de": "Wann mehr Gewicht",
+        "en": "When to add weight"
+      },
+      {
+        "ar": "حين تُكمل أعلى رقم في مدى التكرارات على الجهد المطلوب، في حصتين متتاليتين.",
+        "de": "Wenn du die obere Wiederholungszahl bei der Zielanstrengung in zwei Einheiten hintereinander schaffst.",
+        "en": "When you hit the top of the rep range at the target effort in two consecutive sessions."
+      }
+    ],
+    [
+      {
+        "ar": "دفع الأرجل",
+        "de": "Beinpresse",
+        "en": "Leg press"
+      },
+      {
+        "ar": "زد خمسة كيلوغرامات.",
+        "de": "Plus fünf Kilo.",
+        "en": "Add five kilos."
+      }
+    ],
+    [
+      {
+        "ar": "أجهزة الصدر والظهر",
+        "de": "Brust- und Rückenmaschinen",
+        "en": "Chest and back machines"
+      },
+      {
+        "ar": "زد كيلوغرامين ونصف.",
+        "de": "Plus zweieinhalb Kilo.",
+        "en": "Add two and a half kilos."
+      }
+    ],
+    [
+      {
+        "ar": "الدمبل وتمارين العزل",
+        "de": "Kurzhanteln und Isolation",
+        "en": "Dumbbells and isolation"
+      },
+      {
+        "ar": "زد كيلوغراماً أو اثنين — أو زد تكراراً قبل أن تزيد الوزن.",
+        "de": "Ein bis zwei Kilo — oder erst eine Wiederholung mehr.",
+        "en": "One or two kilos — or add a rep before adding weight."
+      }
+    ],
+    [
+      {
+        "ar": "تمارين الثبات",
+        "de": "Stabilitätsübungen",
+        "en": "Stability work"
+      },
+      {
+        "ar": "زد الثواني أو التكرار. لا تُضف وزناً أبداً.",
+        "de": "Sekunden oder Wiederholungen erhöhen. Niemals Gewicht.",
+        "en": "Add seconds or reps. Never add weight."
+      }
+    ],
+    [
+      {
+        "ar": "متى تُخفّف",
+        "de": "Wann reduzieren",
+        "en": "When to back off"
+      },
+      {
+        "ar": "إذا نزل أداؤك في حصتين متتاليتين، أو ساء نومك، أو زاد ألم ظهرك.",
+        "de": "Wenn die Leistung zweimal hintereinander fällt, der Schlaf schlechter wird oder der Rückenschmerz zunimmt.",
+        "en": "If performance drops two sessions in a row, sleep worsens, or your back pain increases."
+      }
+    ],
+    [
+      {
+        "ar": "أسبوع التخفيف",
+        "de": "Entlastungswoche",
+        "en": "Deload week"
+      },
+      {
+        "ar": "الأسبوع الخامس إن ظهرت المؤشرات، وإلا فالسادس: نفس التمارين بنصف الوزن ونصف المجموعات.",
+        "de": "Woche fünf bei Anzeichen, sonst Woche sechs: gleiche Übungen, halbes Gewicht, halbe Sätze.",
+        "en": "Week five if signs appear, otherwise week six: same exercises, half the weight, half the sets."
+      }
+    ]
+  ],
+  "work": [
+    {
+      "ar": "انحنِ من الورك لا من الظهر. ادفع مؤخرتك للخلف وأبقِ ظهرك مستقيماً — وهذا ما نتدرّب عليه يومياً بالعصا.",
+      "de": "Beuge aus der Hüfte, nicht aus dem Rücken. Gesäß nach hinten, Rücken gerade — genau das üben wir täglich mit dem Stab.",
+      "en": "Hinge from the hip, not the back. Push your hips back and keep your back straight — exactly what the daily stick drill trains."
+    },
+    {
+      "ar": "قرّب الشيء الثقيل من جسمك قبل أن ترفعه. كل عشرة سنتيمترات ابتعاداً عن جسمك تضاعف الحِمل على القرص.",
+      "de": "Bring die Last nah an den Körper, bevor du hebst. Jede zehn Zentimeter Abstand vervielfachen die Belastung der Bandscheibe.",
+      "en": "Bring the load close to your body before lifting. Every ten centimetres away multiplies the load on the disc."
+    },
+    {
+      "ar": "في العمل فوق الرأس، استخدم سُلّماً وارفع مستواك بدل أن ترمي رقبتك للخلف. بروز فقرات الرقبة يتهيّج من البسط المستمر أكثر من أي شيء آخر.",
+      "de": "Bei Überkopfarbeit nimm eine Leiter, statt den Nacken zurückzulegen. Die HWS-Vorwölbung reizt anhaltende Streckung mehr als alles andere.",
+      "en": "For overhead work, use a ladder and raise yourself instead of tipping your neck back. Sustained extension irritates a cervical protrusion more than anything else."
+    },
+    {
+      "ar": "بعد عمل طويل بوضعية سيئة، امشِ من خمس إلى عشر دقائق قبل أن تجلس. الجلوس مباشرة بعد الانحناء الطويل هو أسوأ تركيبة للقرص.",
+      "de": "Nach langer Arbeit in ungünstiger Haltung geh fünf bis zehn Minuten, bevor du dich setzt. Sitzen direkt nach langem Beugen ist die schlechteste Kombination.",
+      "en": "After long work in a poor position, walk five to ten minutes before sitting. Sitting straight after prolonged bending is the worst combination for the disc."
+    }
+  ],
+  "missing": [
+    {
+      "ar": "كم دقيقة تستطيع أن تعطي للحصة الواحدة فعلياً؟",
+      "de": "Wie viele Minuten hast du realistisch pro Einheit?",
+      "en": "How many minutes can you realistically give one session?"
+    },
+    {
+      "ar": "كم ساعة تنام؟",
+      "de": "Wie viele Stunden schläfst du?",
+      "en": "How many hours do you sleep?"
+    },
+    {
+      "ar": "هل لديك تقرير رنين مغناطيسي؟ نصّه الحرفي قد يُغيّر قرارات الفرز.",
+      "de": "Hast du einen MRT-Befund? Sein Wortlaut kann die Auswahl ändern.",
+      "en": "Do you have an MRI report? Its exact wording could change the screening decisions."
+    },
+    {
+      "ar": "وزن الخمسة والسبعين كيلوغراماً — منذ متى هذا القياس؟",
+      "de": "Die 75 kg — von wann ist diese Messung?",
+      "en": "The 75 kg figure — how old is that measurement?"
+    }
+  ],
+  "split": {
+    "title": {
+      "ar": "كيف تقرأ الجدول — قائمتان في كل حصة",
+      "de": "So liest du den Plan — zwei Listen pro Einheit",
+      "en": "How to read the plan — two lists per session"
+    },
+    "body": {
+      "ar": "وقتك بين ساعة وساعتين، وهذا فرق كبير. لذلك كل حصة مقسومة إلى قائمتين. لو ملأتُ الساعتين بتمارين وجاء يوم عندك فيه ساعة واحدة، ستُسرع لتُنهي الجدول — والسرعة تعني تقنية أسوأ، والتقنية الأسوأ هي ما يؤذي القرص. فالتقسيم ليس تنازلاً، بل حماية.",
+      "de": "Du hast zwischen einer und zwei Stunden Zeit — ein großer Unterschied. Deshalb ist jede Einheit in zwei Listen geteilt. Hätte ich zwei Stunden mit Übungen gefüllt, würdest du an einem Ein-Stunden-Tag hetzen — und Hetze bedeutet schlechtere Technik, und schlechte Technik ist das, was die Bandscheibe schädigt. Die Teilung ist kein Kompromiss, sondern Schutz.",
+      "en": "You have between one and two hours, and that's a big difference. So each session is split into two lists. If I filled two hours with exercises and you hit a one-hour day, you'd rush — and rushing means worse technique, and worse technique is what injures the disc. The split isn't a compromise, it's protection."
+    },
+    "a": {
+      "ar": "الأساسي — من واحد إلى ستة. هذه حصة كاملة في ستين دقيقة. لا تتخطاها أبداً.",
+      "de": "Basis — 1 bis 6. Das ist eine vollständige Einheit in 60 Minuten. Niemals überspringen.",
+      "en": "Core — 1 to 6. That's a complete session in 60 minutes. Never skip it."
+    },
+    "b": {
+      "ar": "الإضافي — من سبعة إلى تسعة. أضِفها فقط إن كان عندك تسعون دقيقة أو أكثر، وبعد أن تُنهي الأساسي كاملاً.",
+      "de": "Extra — 7 bis 9. Nur ergänzen ab 90 Minuten und erst nach der vollständigen Basis.",
+      "en": "Extra — 7 to 9. Add only with 90 minutes or more, and only after finishing the core."
+    }
+  },
+  "sleep_note": {
+    "ar": "نومك من ثمان إلى عشر ساعات هو أفضل ما لديك في هذا الملف. الاستشفاء يحدث في النوم لا في النادي، وهذا ما يسمح لنا بأربعة أيام تدريب بحجم كامل بدل ثلاثة محافظة. حافظ عليه — إن نزل إلى ست ساعات، أخبرني واخفض حجم التدريب قبل أن ينزل أداؤك.",
+    "de": "Acht bis zehn Stunden Schlaf sind das Beste in deiner Akte. Regeneration passiert im Schlaf, nicht im Studio — deshalb sind vier volle Trainingstage möglich statt drei vorsichtiger. Sinkt der Schlaf auf sechs Stunden, sag Bescheid und reduziere den Umfang, bevor die Leistung fällt.",
+    "en": "Eight to ten hours of sleep is the best thing in your file. Recovery happens in sleep, not in the gym — that's what allows four full training days instead of three cautious ones. If sleep drops to six hours, tell me and cut volume before performance falls."
+  },
+  "weight_note": {
+    "ar": "قياس الخمسة والسبعين كيلوغراماً عمره من ستة أشهر إلى سنة. هذا رقم منتهي الصلاحية، ولا يصلح أساساً لأي حساب سعرات — الخطأ فيه قد يصل إلى عدة كيلوغرامات في أي اتجاه. قِس وزنك صباح غد قبل الأكل وبعد الحمام، وأعد القياس أربعة صباحات في الأسبوع الأول، ثم خذ متوسطها. الرقم اليومي الواحد يتذبذب كيلوغراماً أو اثنين بسبب الماء والملح والطعام، والمتوسط وحده هو ما يُبنى عليه.",
+    "de": "Die 75-kg-Messung ist sechs bis zwölf Monate alt und taugt nicht als Basis für eine Kalorienberechnung — der Fehler kann mehrere Kilo betragen. Wiege dich morgen früh nüchtern nach dem Bad, wiederhole das an vier Morgen in der ersten Woche und nimm den Durchschnitt. Der Tageswert schwankt durch Wasser, Salz und Nahrung um ein bis zwei Kilo.",
+    "en": "The 75 kg figure is six to twelve months old and can't anchor a calorie calculation — the error could be several kilos. Weigh yourself tomorrow morning before eating and after the bathroom, repeat on four mornings in week one, and take the average. A single day swings one to two kilos from water, salt and food."
+  },
+  "forbidden_note": {
+    "ar": "لا تستطيع أن تتجنّب حركة لا تعرف شكلها. لذلك لكل ممنوع هنا صورته لتعرفه إن رأيته في النادي أو اقترحه عليك أحد.",
+    "de": "Du kannst keine Bewegung vermeiden, deren Aussehen du nicht kennst. Deshalb hat jedes Verbot hier sein Bild — damit du es erkennst, wenn du es im Studio siehst oder es dir jemand vorschlägt.",
+    "en": "You can't avoid a movement you can't recognise. So every ban here comes with its picture — so you know it if you see it in the gym or someone suggests it."
+  },
+  "forbidden_why_alt_video": {
+    "ar": "في كل بطاقة رابطان. <b>الأحمر</b> يفتح بحثاً عن الحركة الممنوعة نفسها — لتعرفها بالحركة لا بالصورة فقط، لأن صورة ثابتة لا تُفرّق بين حركتين متشابهتين. <b>الأخضر</b> يفتح البديل الآمن، وهو ما ستفعله فعلاً. شاهد الأحمر مرة لتعرف الشكل، ثم انسَه.",
+    "de": "Jede Karte hat zwei Links. <b>Rot</b> öffnet eine Suche nach der verbotenen Bewegung selbst — damit du sie in Bewegung erkennst, denn ein Standbild unterscheidet zwei ähnliche Übungen nicht. <b>Grün</b> öffnet die sichere Alternative, also das, was du tatsächlich machst. Sieh dir Rot einmal an, dann vergiss es.",
+    "en": "Each card has two links. <b>Red</b> opens a search for the forbidden movement itself — so you recognise it in motion, because a still image can't tell two similar exercises apart. <b>Green</b> opens the safe alternative, which is what you'll actually do. Watch the red one once, then forget it."
+  },
+  "ui": {
+    "tab_over": {
+      "ar": "نظرة عامة",
+      "de": "Übersicht",
+      "en": "Overview"
+    },
+    "tab_daily": {
+      "ar": "يومي",
+      "de": "Täglich",
+      "en": "Daily"
+    },
+    "tab_rules": {
+      "ar": "الممنوع والتوقف",
+      "de": "Verboten & Stopp",
+      "en": "Forbidden & Stop"
+    },
+    "tab_prog": {
+      "ar": "التدرّج والعمل",
+      "de": "Steigerung & Arbeit",
+      "en": "Progression & Work"
+    },
+    "sets": {
+      "ar": "مجموعات",
+      "de": "Sätze",
+      "en": "Sets"
+    },
+    "reps": {
+      "ar": "تكرارات",
+      "de": "Wdh.",
+      "en": "Reps"
+    },
+    "rest": {
+      "ar": "راحة",
+      "de": "Pause",
+      "en": "Rest"
+    },
+    "rpe": {
+      "ar": "جهد",
+      "de": "Anstr.",
+      "en": "Effort"
+    },
+    "warmup": {
+      "ar": "الإحماء",
+      "de": "Aufwärmen",
+      "en": "Warm-up"
+    },
+    "cooldown": {
+      "ar": "التهدئة",
+      "de": "Abwärmen",
+      "en": "Cool-down"
+    },
+    "core": {
+      "ar": "أساسي",
+      "de": "Basis",
+      "en": "Core"
+    },
+    "extra": {
+      "ar": "إضافي",
+      "de": "Extra",
+      "en": "Extra"
+    },
+    "forbidden": {
+      "ar": "ممنوع",
+      "de": "Verboten",
+      "en": "Forbidden"
+    },
+    "swap": {
+      "ar": "بدّلها بـ",
+      "de": "Ersetze durch",
+      "en": "Replace with"
+    },
+    "watch": {
+      "ar": "شاهد الحركة",
+      "de": "Übung ansehen",
+      "en": "Watch movement"
+    },
+    "watch_fb": {
+      "ar": "شوف الحركة",
+      "de": "Bewegung ansehen",
+      "en": "See the movement"
+    },
+    "watch_alt": {
+      "ar": "شاهد البديل",
+      "de": "Alternative ansehen",
+      "en": "Watch alternative"
+    },
+    "frame": {
+      "ar": "الإطار العام",
+      "de": "Rahmen",
+      "en": "Framework"
+    },
+    "week": {
+      "ar": "توزيع الأسبوع",
+      "de": "Wochenplan",
+      "en": "Weekly split"
+    },
+    "week_lead": {
+      "ar": "اضغط على أي يوم تدريب للانتقال إلى جلسته. إن صادفك يوم عمل ثقيل جداً، بدّله بيوم مشي — الجدول يخدمك لا العكس.",
+      "de": "Tippe auf einen Trainingstag, um zur Einheit zu springen. Bei einem sehr harten Arbeitstag tausche ihn gegen einen Gehtag — der Plan dient dir, nicht umgekehrt.",
+      "en": "Tap any training day to jump to its session. On a very heavy work day, swap it for a walking day — the plan serves you, not the other way round."
+    },
+    "missing": {
+      "ar": "معلومات ما زالت ناقصة",
+      "de": "Noch fehlende Angaben",
+      "en": "Still missing"
+    },
+    "missing_lead": {
+      "ar": "إجابتها تُحسّن ضبط البرنامج.",
+      "de": "Ihre Beantwortung verbessert die Feinabstimmung.",
+      "en": "Answering these improves the tuning."
+    },
+    "fb_title": {
+      "ar": "ممنوع في هذه المرحلة",
+      "de": "In dieser Phase verboten",
+      "en": "Forbidden in this phase"
+    },
+    "fb_lead": {
+      "ar": "هذه القائمة ليست أبدية — نراجعها بين الأسبوع الخامس والثامن حسب استجابتك. لكل منع سبب مكتوب بجانبه وبديل آمن تحته.",
+      "de": "Diese Liste ist nicht endgültig — wir prüfen sie zwischen Woche fünf und acht. Jedes Verbot hat einen Grund und eine sichere Alternative.",
+      "en": "This list isn't permanent — we review it between weeks five and eight. Every ban has a stated reason and a safe alternative below it."
+    },
+    "stop_title": {
+      "ar": "أوقف التمرين فوراً إذا",
+      "de": "Brich sofort ab, wenn",
+      "en": "Stop immediately if"
+    },
+    "prog_title": {
+      "ar": "التدرّج — متى تزيد ومتى تُخفّف",
+      "de": "Steigerung — wann mehr, wann weniger",
+      "en": "Progression — when to add, when to back off"
+    },
+    "work_title": {
+      "ar": "أهم جزء في البرنامج كله — العمل",
+      "de": "Der wichtigste Teil — die Arbeit",
+      "en": "The most important part — your work"
+    },
+    "work_lead": {
+      "ar": "قلت إن ظهرك يؤلمك من العمل لا من النادي. إذاً أكبر مكسب لك ليس في النادي.",
+      "de": "Du sagtest, dein Rücken schmerzt von der Arbeit, nicht vom Studio. Der größte Gewinn liegt also nicht im Studio.",
+      "en": "You said your back hurts from work, not from the gym. So your biggest gain isn't in the gym."
+    },
+    "divider": {
+      "ar": "ما فوق حصة كاملة في ستين دقيقة. ما تحت يُضاف فقط إن كان عندك تسعون دقيقة أو أكثر",
+      "de": "Oben: eine vollständige Einheit in 60 Minuten. Unten: nur ergänzen ab 90 Minuten",
+      "en": "Above: a complete session in 60 minutes. Below: add only if you have 90 minutes or more"
+    },
+    "footer": {
+      "ar": "صور التمارين من قاعدة free-exercise-db وهي في الملكية العامة. الأشكال المرسومة لتمارين الثبات من إعداد هذه الصفحة. روابط يوتيوب تفتح بحثاً عن الحركة — لا فيديو محدداً — حتى لا تنكسر مع الوقت. الصفحة تعمل بدون إنترنت؛ الصور مضمّنة داخلها.",
+      "de": "Übungsbilder aus der free-exercise-db (gemeinfrei). Die gezeichneten Stabilitätsübungen wurden für diese Seite erstellt. YouTube-Links öffnen eine Suche — kein festes Video — damit sie nicht veralten. Die Seite funktioniert offline; die Bilder sind eingebettet.",
+      "en": "Exercise photos from the public-domain free-exercise-db. The drawn stability exercises were made for this page. YouTube links open a search — not a fixed video — so they never break. The page works offline; images are embedded."
+    },
+    "sleep_h": {
+      "ar": "عن نومك",
+      "de": "Zu deinem Schlaf",
+      "en": "About your sleep"
+    },
+    "weight_h": {
+      "ar": "عن وزنك — اقرأ هذا",
+      "de": "Zu deinem Gewicht — bitte lesen",
+      "en": "About your weight — read this"
+    },
+    "exercises": {
+      "ar": "التمارين",
+      "de": "Übungen",
+      "en": "Exercises"
+    },
+    "tab_food": {
+      "ar": "الأكل",
+      "de": "Ernährung",
+      "en": "Nutrition"
+    },
+    "targets": {
+      "ar": "الأهداف اليومية",
+      "de": "Tagesziele",
+      "en": "Daily targets"
+    },
+    "how": {
+      "ar": "كيف حُسبت",
+      "de": "Wie berechnet",
+      "en": "How it was calculated"
+    },
+    "rules_food": {
+      "ar": "قواعد لا تنكسر",
+      "de": "Feste Regeln",
+      "en": "Rules that hold"
+    }
+  },
+  "title": {
+    "ar": "البرنامج التدريبي — سامر (مثال)",
+    "de": "Trainingsplan — Samer (Beispiel)",
+    "en": "Training Plan — Samer (example)"
+  },
+  "nutrition": {
+    "title": {
+      "ar": "البرنامج الغذائي",
+      "de": "Ernährungsplan",
+      "en": "Nutrition plan"
+    },
+    "provisional": {
+      "ar": "<b>هذه الأرقام مؤقتة.</b> محسوبة على وزن ٧٥ كغ وعمره من ستة أشهر إلى سنة. زِن نفسك أربعة صباحات في الأسبوع الأول قبل الأكل، أعطني المتوسط ومحيط الخصر، وأعيد ضبط كل شيء على أرقامك الحقيقية.",
+      "de": "<b>Diese Zahlen sind vorläufig.</b> Sie beruhen auf 75 kg — eine Messung, die sechs bis zwölf Monate alt ist. Wiege dich in der ersten Woche an vier Morgen nüchtern, gib mir den Durchschnitt und den Taillenumfang, dann rechne ich alles neu.",
+      "en": "<b>These numbers are provisional.</b> They're based on 75 kg, a measurement six to twelve months old. Weigh yourself on four mornings in week one, send me the average and your waist measurement, and I'll recalculate everything."
+    },
+    "targets": [
+      [
+        {
+          "ar": "السعرات",
+          "de": "Kalorien",
+          "en": "Calories"
+        },
+        "2600"
+      ],
+      [
+        {
+          "ar": "بروتين",
+          "de": "Protein",
+          "en": "Protein"
+        },
+        {
+          "ar": "١٦٥ غ",
+          "de": "165 g",
+          "en": "165 g"
+        }
+      ],
+      [
+        {
+          "ar": "دهون",
+          "de": "Fett",
+          "en": "Fat"
+        },
+        {
+          "ar": "٦٠ غ",
+          "de": "60 g",
+          "en": "60 g"
+        }
+      ],
+      [
+        {
+          "ar": "كربوهيدرات",
+          "de": "Kohlenhydrate",
+          "en": "Carbs"
+        },
+        {
+          "ar": "٣٥٠ غ",
+          "de": "350 g",
+          "en": "350 g"
+        }
+      ]
+    ],
+    "how": {
+      "ar": "الاستهلاك التقديري ٢٨٥٠ سعرة (وزنك وطولك وعمرك، مع معامل نشاط مرتفع بسبب عملك البدني). العجز ٢٥٠ سعرة فقط — صغير عن قصد، لأن هدفك خسارة دهون <b>مع</b> بناء عضل، والعجز الكبير يمنع الثاني. النزول المتوقع ربع كيلو في الأسبوع تقريباً، وهذا هو المعدّل الذي يحافظ على العضل.",
+      "de": "Geschätzter Verbrauch 2850 kcal (Gewicht, Größe, Alter, hoher Aktivitätsfaktor wegen körperlicher Arbeit). Defizit nur 250 kcal — bewusst klein, weil du Fett verlieren <b>und</b> Muskeln aufbauen willst; ein großes Defizit verhindert Letzteres. Erwartet: rund 0,25 kg pro Woche.",
+      "en": "Estimated expenditure 2850 kcal (weight, height, age, high activity factor from physical work). The deficit is only 250 kcal — deliberately small, because you want fat loss <b>and</b> muscle gain, and a large deficit blocks the second. Expect around 0.25 kg per week."
+    },
+    "protein_note": {
+      "ar": "<b>السمك غيّر الخطة كلها.</b> قبل أن تذكره كانت مصادر البروتين المتاحة هي اللحم والأجبان فقط، والوصول إلى ١٦٥ غ كان يتطلب كمية لحم كبيرة يومياً — مكلفة ودهونها عالية. السمك بروتين عالٍ ودهون منخفضة، ومعه صار الرقم سهل المنال.",
+      "de": "<b>Fisch hat den ganzen Plan verändert.</b> Vorher gab es nur Fleisch und Käse als Proteinquellen, und 165 g hätten täglich sehr viel Fleisch bedeutet — teuer und fettreich. Fisch ist proteinreich und fettarm; damit ist die Zahl gut erreichbar.",
+      "en": "<b>Fish changed the whole plan.</b> Before you mentioned it, the only protein sources were meat and cheese, and hitting 165 g meant a lot of meat daily — expensive and high in fat. Fish is high protein and low fat, which makes the number easy to reach."
+    },
+    "sources": {
+      "title": {
+        "ar": "مصادر البروتين من قائمتك",
+        "de": "Deine Proteinquellen",
+        "en": "Your protein sources"
+      },
+      "rows": [
+        [
+          {
+            "ar": "سمك أبيض (بلطي، قد، بولاك)",
+            "de": "Weißfisch (Tilapia, Kabeljau, Seelachs)",
+            "en": "White fish (tilapia, cod, pollock)"
+          },
+          "≈ 20-22 غ / 100 غ",
+          {
+            "ar": "الأفضل — بروتين عالٍ ودهون قليلة",
+            "de": "Am besten — viel Protein, wenig Fett",
+            "en": "Best — high protein, low fat"
+          }
+        ],
+        [
+          {
+            "ar": "سمك دهني (سلمون، ماكريل، سردين)",
+            "de": "Fetter Fisch (Lachs, Makrele, Sardine)",
+            "en": "Oily fish (salmon, mackerel, sardine)"
+          },
+          "≈ 20-25 غ / 100 غ",
+          {
+            "ar": "مصدر أوميغا ٣ — مرتان أسبوعياً",
+            "de": "Omega-3-Quelle — zweimal pro Woche",
+            "en": "Omega-3 source — twice a week"
+          }
+        ],
+        [
+          {
+            "ar": "واي بروتين",
+            "de": "Whey-Protein",
+            "en": "Whey protein"
+          },
+          {
+            "ar": "≈ ٢٤ غ / سكوب",
+            "de": "≈ 24 g / Portion",
+            "en": "≈ 24 g / scoop"
+          },
+          {
+            "ar": "أداة راحة لسدّ الفارق، ليس أساساً",
+            "de": "Lückenfüller, keine Basis",
+            "en": "A gap-filler, not a base"
+          }
+        ],
+        [
+          {
+            "ar": "لحم بقر قليل الدهن",
+            "de": "Mageres Rindfleisch",
+            "en": "Lean beef"
+          },
+          "≈ 26 غ / 100 غ",
+          {
+            "ar": "مصدر حديد جيد",
+            "de": "Gute Eisenquelle",
+            "en": "Good iron source"
+          }
+        ],
+        [
+          {
+            "ar": "لحم غنم",
+            "de": "Lammfleisch",
+            "en": "Lamb"
+          },
+          "≈ 25 غ / 100 غ",
+          {
+            "ar": "دهونه أعلى — احسبها ضمن الستين غراماً",
+            "de": "Fettreicher — im 60-g-Budget mitrechnen",
+            "en": "Higher fat — count it in the 60 g budget"
+          }
+        ],
+        [
+          {
+            "ar": "موزاريلا",
+            "de": "Mozzarella",
+            "en": "Mozzarella"
+          },
+          "≈ 22 غ / 100 غ",
+          {
+            "ar": "من أفضل أجبانك المسموحة",
+            "de": "Einer deiner besten erlaubten Käse",
+            "en": "One of your best allowed cheeses"
+          }
+        ],
+        [
+          {
+            "ar": "بارميزان",
+            "de": "Parmesan",
+            "en": "Parmesan"
+          },
+          "≈ 35 غ / 100 غ",
+          {
+            "ar": "مركّز جداً — كميات صغيرة تكفي",
+            "de": "Sehr konzentriert — kleine Mengen genügen",
+            "en": "Very concentrated — small amounts go far"
+          }
+        ]
+      ]
+    },
+    "days": [
+      {
+        "name": {
+          "ar": "يوم تدريب",
+          "de": "Trainingstag",
+          "en": "Training day"
+        },
+        "meals": [
+          [
+            {
+              "ar": "فطور",
+              "de": "Frühstück",
+              "en": "Breakfast"
+            },
+            {
+              "ar": "توست حبة كاملة (شريحتان) + جبنة صفراء أو موزاريلا + ملعقة عسل أو مربى + فاكهة",
+              "de": "Vollkorntoast (2 Scheiben) + gelber Käse oder Mozzarella + 1 EL Honig oder Marmelade + Obst",
+              "en": "Wholegrain toast (2 slices) + yellow cheese or mozzarella + 1 tbsp honey or jam + fruit"
+            },
+            "≈ 520"
+          ],
+          [
+            {
+              "ar": "قبل التمرين",
+              "de": "Vor dem Training",
+              "en": "Pre-workout"
+            },
+            {
+              "ar": "تمر (٣-٤ حبات) + قهوة إن أردت",
+              "de": "Datteln (3–4) + Kaffee nach Wunsch",
+              "en": "Dates (3–4) + coffee if you like"
+            },
+            "≈ 180"
+          ],
+          [
+            {
+              "ar": "بعد التمرين",
+              "de": "Nach dem Training",
+              "en": "Post-workout"
+            },
+            {
+              "ar": "سكوب واي بروتين + موزة أو فاكهة",
+              "de": "1 Portion Whey + Banane oder Obst",
+              "en": "1 scoop whey + banana or fruit"
+            },
+            "≈ 230"
+          ],
+          [
+            {
+              "ar": "غداء",
+              "de": "Mittagessen",
+              "en": "Lunch"
+            },
+            {
+              "ar": "سمك مشوي (٢٠٠ غ) + رز أو برغل أو فريكة (١٥٠ غ مطبوخ) + كوسا وباذنجان مشوي",
+              "de": "Fisch gegrillt (200 g) + Reis, Bulgur oder Freekeh (150 g gegart) + gegrillte Zucchini und Aubergine",
+              "en": "Grilled fish (200 g) + rice, bulgur or freekeh (150 g cooked) + grilled zucchini and aubergine"
+            },
+            "≈ 720"
+          ],
+          [
+            {
+              "ar": "سناك",
+              "de": "Snack",
+              "en": "Snack"
+            },
+            {
+              "ar": "خبز أسمر + كيري أو لافاش كي ري + فاكهة",
+              "de": "Schwarzbrot + Kiri oder La vache qui rit + Obst",
+              "en": "Brown bread + Kiri or La vache qui rit + fruit"
+            },
+            "≈ 330"
+          ],
+          [
+            {
+              "ar": "عشاء",
+              "de": "Abendessen",
+              "en": "Dinner"
+            },
+            {
+              "ar": "لحم بقر قليل الدهن (١٥٠ غ) + بطاطا مسلوقة أو مشوية (٢٠٠ غ) + فطر مقلي بقليل من الزبدة",
+              "de": "Mageres Rind (150 g) + Kartoffeln gekocht oder gegrillt (200 g) + Pilze in wenig Butter",
+              "en": "Lean beef (150 g) + boiled or grilled potatoes (200 g) + mushrooms in a little butter"
+            },
+            "≈ 620"
+          ]
+        ]
+      },
+      {
+        "name": {
+          "ar": "يوم راحة أو مشي",
+          "de": "Ruhe- oder Gehtag",
+          "en": "Rest or walking day"
+        },
+        "meals": [
+          [
+            {
+              "ar": "فطور",
+              "de": "Frühstück",
+              "en": "Breakfast"
+            },
+            {
+              "ar": "توست حبة كاملة (شريحتان) + موزاريلا + فاكهة",
+              "de": "Vollkorntoast (2 Scheiben) + Mozzarella + Obst",
+              "en": "Wholegrain toast (2 slices) + mozzarella + fruit"
+            },
+            "≈ 430"
+          ],
+          [
+            {
+              "ar": "غداء",
+              "de": "Mittagessen",
+              "en": "Lunch"
+            },
+            {
+              "ar": "سمك أو لحم (٢٠٠ غ) + فريكة أو رز (١٢٠ غ مطبوخ) + قرع وكوسا",
+              "de": "Fisch oder Fleisch (200 g) + Freekeh oder Reis (120 g gegart) + Kürbis und Zucchini",
+              "en": "Fish or meat (200 g) + freekeh or rice (120 g cooked) + pumpkin and zucchini"
+            },
+            "≈ 640"
+          ],
+          [
+            {
+              "ar": "سناك",
+              "de": "Snack",
+              "en": "Snack"
+            },
+            {
+              "ar": "سكوب واي بروتين + تمر (حبتان)",
+              "de": "1 Portion Whey + 2 Datteln",
+              "en": "1 scoop whey + 2 dates"
+            },
+            "≈ 250"
+          ],
+          [
+            {
+              "ar": "عشاء",
+              "de": "Abendessen",
+              "en": "Dinner"
+            },
+            {
+              "ar": "سمك (١٨٠ غ) + بطاطا مشوية (١٥٠ غ) + باذنجان بالفرن",
+              "de": "Fisch (180 g) + Kartoffeln gegrillt (150 g) + Aubergine aus dem Ofen",
+              "en": "Fish (180 g) + grilled potatoes (150 g) + baked aubergine"
+            },
+            "≈ 560"
+          ],
+          [
+            {
+              "ar": "قبل النوم",
+              "de": "Vor dem Schlafen",
+              "en": "Before bed"
+            },
+            {
+              "ar": "جبنة مطبوخة + خبز أسمر شريحة",
+              "de": "Gekochter Käse + 1 Scheibe Schwarzbrot",
+              "en": "Cooked cheese + 1 slice brown bread"
+            },
+            "≈ 270"
+          ]
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "ar": "<b>لم أُضف صنفاً واحداً خارج قائمتك.</b> راجِع أي وجبة — كل مكوّن فيها من الأصناف التي ذكرتها.",
+        "de": "<b>Ich habe nichts außerhalb deiner Liste hinzugefügt.</b> Prüfe jede Mahlzeit — jede Zutat stammt aus deinen Angaben.",
+        "en": "<b>I added nothing outside your list.</b> Check any meal — every ingredient comes from what you gave me."
+      },
+      {
+        "ar": "<b>الواي بروتين أداة راحة لا أساس.</b> استعمله لسدّ الفارق في نهاية اليوم، لا كبديل عن وجبة. الطعام الحقيقي يُشبع أكثر بنفس السعرات.",
+        "de": "<b>Whey ist ein Hilfsmittel, keine Basis.</b> Nutze es, um die Lücke am Tagesende zu schließen, nicht als Mahlzeitersatz.",
+        "en": "<b>Whey is a convenience tool, not a base.</b> Use it to close the gap at the end of the day, not to replace a meal."
+      },
+      {
+        "ar": "<b>البطاطا المقلية مسموحة لكن احسب زيتها.</b> مئة غرام مقلية تقارب ضعف المسلوقة في السعرات. لا تمنعها — اجعلها مرة أو مرتين في الأسبوع بدل يومياً.",
+        "de": "<b>Pommes sind erlaubt, aber rechne das Öl mit.</b> 100 g frittiert haben fast doppelt so viele Kalorien wie gekocht. Ein- bis zweimal pro Woche statt täglich.",
+        "en": "<b>Fried potatoes are allowed, but count the oil.</b> 100 g fried is nearly double boiled in calories. Once or twice a week rather than daily."
+      },
+      {
+        "ar": "<b>السكر والحلاوة والمربى مسموحة وليست عدواً.</b> لكنها سعرات بلا إشباع تقريباً. أبقِها ضمن حدود ملعقة أو اثنتين يومياً وستدخل في الحساب بسهولة.",
+        "de": "<b>Zucker, Halva und Marmelade sind erlaubt und kein Feind.</b> Sie sättigen aber kaum. Ein bis zwei Löffel täglich passen problemlos in die Rechnung.",
+        "en": "<b>Sugar, halva and jam are allowed and not the enemy.</b> They just don't fill you up. One or two spoons a day fits the maths easily."
+      },
+      {
+        "ar": "<b>اشرب ماء عادياً — الغازي ممنوع عندك حتى لو كان ماءً.</b> والشاي الأسود ممنوع، لكن القهوة ليست في قائمة الممنوع.",
+        "de": "<b>Trink stilles Wasser — Sprudel ist bei dir verboten, auch als Wasser.</b> Schwarztee ist verboten, Kaffee steht nicht auf deiner Verbotsliste.",
+        "en": "<b>Drink still water — sparkling is on your forbidden list even as water.</b> Black tea is out, but coffee isn't on your list."
+      }
+    ],
+    "gap": {
+      "ar": "<b>ما زالت هناك فجوة أُبلغك بها ولا أحلّها من عندي:</b> قائمتك تستبعد الخضار الورقي والجزر والشمندر ومعظم البقوليات، وهذه مجموعات تحمل فيتامينات ومعادن معينة. الباذنجان والكوسا والقرع والفطر تغطي جزءاً لا كله. لن أقترح مكمّلات من رأسي — الطريق الصحيح <b>فحص دم عند الطبيب</b>، خصوصاً وأنت ذاهب إليه على أي حال.",
+      "de": "<b>Eine Lücke, die ich melde und nicht eigenmächtig fülle:</b> Deine Liste schließt Blattgemüse, Karotten, Rote Bete und die meisten Hülsenfrüchte aus — Gruppen mit bestimmten Vitaminen und Mineralstoffen. Aubergine, Zucchini, Kürbis und Pilze decken einen Teil, nicht alles. Ich schlage keine Präparate vor — der richtige Weg ist ein <b>Blutbild beim Arzt</b>.",
+      "en": "<b>One gap I'm flagging rather than fixing on my own:</b> your list excludes leafy greens, carrots, beetroot and most legumes — groups carrying certain vitamins and minerals. Aubergine, zucchini, pumpkin and mushrooms cover part of it, not all. I won't suggest supplements on my own — the right route is <b>blood work at the doctor</b>."
+    }
+  }
+}
