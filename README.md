@@ -10,6 +10,27 @@ A virtual coaching team for training, nutrition and safe movement, built for peo
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Screens for dangerous symptoms before any training advice.
+- Analyzes your situation, then sorts exercises into allowed, allowed with changes, and stopped (great for injuries such as back problems).
+- Builds a progressive training plan and a nutrition plan.
+- Delivers the program as a clean HTML page, and adjusts it as you report progress.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Build me a 3-day gym plan, I have a lower-back disc problem
+
+> I want to lose 8 kg, make me a nutrition plan
+
+> My knee hurts when I squat, what should I change?
+
+## What you get
+
+A personal program page with exercises, progression and nutrition.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -40,6 +61,8 @@ MIT. Exercise photos in `assets/exercise-db` come from [yuhonas/free-exercise-db
 <div dir="rtl">
 
 ## بالعربي
+
+مدرب رياضة وتغذية آمن: بيراعي الإصابات، بيفرز التمارين المسموحة والممنوعة، وبيطلعلك برنامج كامل بصفحة HTML.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/safe-fitness-and-nutrition-coach-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
